@@ -30,6 +30,7 @@ such a number means anything for a farmer with a phone:
 | 4. App | A web app that runs the model on the phone itself, works offline, and is honest about when it is unsure |
 | 5. Documentation | Report, model card, dataset card |
 | 6. Field accuracy | Split the field photos into train, validation and test sets (keeping copies of a photo together), compared methods with and without labelled field photos under a protocol fixed in advance, and deployed the best one in the app |
+| 7. More field data | Added a second field dataset (FieldPlant, plantation photos), tried a larger network, tested on corn photos from a third source never used for training, checked for overfitting, and deployed the winner |
 
 ## What we found
 
@@ -53,6 +54,12 @@ All numbers are averages over three training runs and come straight from the sav
    held-out field photos from 18% to 54%, at a cost of under 1 point on lab photos. Its
    confidence also becomes meaningful (calibration error from 60% to 7%). Methods that use no
    field labels gain only 2–4 points. Details in [docs/field.md](docs/field.md).
+8. **More field data and a larger network help further.** Fine-tuning EfficientNetB0 on
+   PlantDoc plus FieldPlant photos gives 59.9% on held-out PlantDoc photos, 85.4% on held-out
+   FieldPlant photos and 68.7% on 1,020 corn photos from a source never used for training
+   (the MobileNetV1 model: 54.3%, 50.0% and 60.0%), with 99.4% kept on lab photos. The model
+   still fits its training photos better than new ones (about 25 points), so more labelled
+   field photos remain the main need. Details in [docs/field2.md](docs/field2.md).
 
 Trained on lab photos only (mean of 3 runs; field photos: all 2,557 PlantDoc images):
 
@@ -63,9 +70,12 @@ Trained on lab photos only (mean of 3 runs; field photos: all 2,557 PlantDoc ima
 | MobileNetV2 | 2.31 | 97.5% | 15.0% |
 | MobileNetV3-Small | 0.96 | 98.5% | 13.8% |
 | EfficientNetB0 | 4.10 | 99.2% | 18.2% |
-| **MobileNetV1 + field fine-tuning** (used in the app) | 3.27 | 97.8% | 54.3%* |
+| MobileNetV1 + PlantDoc fine-tuning | 3.27 | 97.8% | 54.3%* |
+| **EfficientNetB0 + PlantDoc and FieldPlant fine-tuning** (used in the app) | 4.10 | 99.0% | 60.8%* |
 
-\* on the 898 held-out field-test photos, which were not used for training or for any choice.
+\* one training run, on the 898 held-out field-test photos, which were not used for training
+or for any choice; the app model was the best of three runs on validation photos, and the
+three runs average 59.9%.
 
 ## What is Grad-CAM?
 
@@ -88,7 +98,7 @@ The web app classifies a leaf photo into one of 38 classes (14 crops, healthy or
 model runs inside the browser, so photos stay on the phone, and the app keeps working without
 internet once it has been opened. It answers "not a leaf" when the photo has too few plant
 colours, says "not sure" when the model is unsure, always shows the three most likely classes,
-and states the measured accuracy on field photos (54% on held-out PlantDoc photos). It also includes a
+and states the measured accuracy on field photos (61% on held-out PlantDoc photos). It also includes a
 library of the 38 classes and a page with the research results. On request it also draws a
 Grad-CAM heat map of where the model looked, computed on the phone as well.
 
@@ -104,7 +114,7 @@ flowchart LR
   A --> T[Training: 5 models x 3 seeds]
   T --> E[Evaluation: lab and field,<br/>Grad-CAM, compression]
   E --> R[Report and figures]
-  T --> M[MobileNetV1, exported for the browser]
+  T --> M[EfficientNetB0 fine-tuned on field photos,<br/>exported for the browser]
   M --> W[Web app on the phone, offline:<br/>prediction and heat map]
 ```
 
@@ -130,7 +140,8 @@ flowchart LR
 ## Data
 
 Training images come from the New Plant Diseases Dataset, a re-release of PlantVillage
-(CC BY-SA 3.0); field photos from PlantDoc (CC BY 4.0). The repository contains no dataset
+(CC BY-SA 3.0); field photos from PlantDoc and FieldPlant (both CC BY 4.0); CD&S corn photos (no licence
+stated) are used only for testing. The repository contains no dataset
 images apart from small example figures, with attribution. See the
 [dataset card](docs/dataset_card.md).
 

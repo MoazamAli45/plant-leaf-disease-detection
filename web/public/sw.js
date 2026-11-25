@@ -2,7 +2,7 @@
 // - Pages: network first, falling back to the cached copy (so updates arrive when online).
 // - Model, wasm and built assets: cache first (they are immutable or versioned).
 // Bump VERSION whenever the model files change, or browsers keep serving the old model.
-const VERSION = "leafdx-339eae100fa4";
+const VERSION = "leafdx-3368734963ad";
 const PRECACHE = [
   "/",
   "/detect",

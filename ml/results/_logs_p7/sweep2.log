@@ -1,0 +1,77 @@
+exists: results/p7_ref_p6deployed/seed0
+exists: results/p7_ref_p3_mobilenet_v1/seed0
+exists: results/p7_ref_p3_efficientnet_b0/seed0
+exists: results/p7_P_p3_mobilenet_v1/seed0
+exists: results/p7_P_p3_mobilenet_v1/seed1
+exists: results/p7_P_p3_mobilenet_v1/seed2
+exists: results/p7_PF_p3_mobilenet_v1/seed0
+exists: results/p7_PF_p3_mobilenet_v1/seed1
+exists: results/p7_PF_p3_mobilenet_v1/seed2
+exists: results/p7_P_p3_efficientnet_b0/seed0
+exists: results/p7_P_p3_efficientnet_b0/seed1
+exists: results/p7_P_p3_efficientnet_b0/seed2
+exists: results/p7_PF_p3_efficientnet_b0/seed0
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+112/112 - 75s - 669ms/step - accuracy: 0.6525 - loss: 1.5046 - val_accuracy: 0.4767 - val_loss: 1.9779
+Epoch 2/15
+112/112 - 73s - 648ms/step - accuracy: 0.7281 - loss: 1.0160 - val_accuracy: 0.5466 - val_loss: 1.6110
+Epoch 3/15
+112/112 - 66s - 587ms/step - accuracy: 0.7511 - loss: 0.8485 - val_accuracy: 0.5986 - val_loss: 1.4043
+Epoch 4/15
+112/112 - 67s - 594ms/step - accuracy: 0.7862 - loss: 0.7311 - val_accuracy: 0.6329 - val_loss: 1.2847
+Epoch 5/15
+112/112 - 62s - 558ms/step - accuracy: 0.8058 - loss: 0.6467 - val_accuracy: 0.6452 - val_loss: 1.1923
+Epoch 6/15
+112/112 - 63s - 561ms/step - accuracy: 0.8131 - loss: 0.5841 - val_accuracy: 0.6603 - val_loss: 1.1576
+Epoch 7/15
+112/112 - 63s - 561ms/step - accuracy: 0.8366 - loss: 0.5376 - val_accuracy: 0.6699 - val_loss: 1.1255
+Epoch 8/15
+112/112 - 64s - 573ms/step - accuracy: 0.8470 - loss: 0.4924 - val_accuracy: 0.6781 - val_loss: 1.0941
+Epoch 9/15
+112/112 - 63s - 562ms/step - accuracy: 0.8599 - loss: 0.4445 - val_accuracy: 0.6918 - val_loss: 1.0550
+Epoch 10/15
+112/112 - 64s - 569ms/step - accuracy: 0.8666 - loss: 0.4083 - val_accuracy: 0.6945 - val_loss: 1.0287
+Epoch 11/15
+112/112 - 63s - 567ms/step - accuracy: 0.8772 - loss: 0.3767 - val_accuracy: 0.7027 - val_loss: 1.0240
+Epoch 12/15
+112/112 - 62s - 550ms/step - accuracy: 0.8770 - loss: 0.3604 - val_accuracy: 0.7055 - val_loss: 1.0063
+Epoch 13/15
+112/112 - 66s - 586ms/step - accuracy: 0.8966 - loss: 0.3184 - val_accuracy: 0.7014 - val_loss: 0.9992
+Epoch 14/15
+112/112 - 70s - 622ms/step - accuracy: 0.9064 - loss: 0.2937 - val_accuracy: 0.7110 - val_loss: 1.0547
+Epoch 15/15
+112/112 - 64s - 575ms/step - accuracy: 0.9039 - loss: 0.2835 - val_accuracy: 0.7096 - val_loss: 1.0101
+results/p7_PF_p3_efficientnet_b0/seed1 {'pd_test_tta': 59.13, 'fp_test_tta': 85.47, 'cds_tta': 73.04, 'selection_tta': 61.81, 'lab_check': 99.06}
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/15
+112/112 - 71s - 633ms/step - accuracy: 0.6642 - loss: 1.4881 - val_accuracy: 0.4616 - val_loss: 2.0101
+Epoch 2/15
+112/112 - 68s - 604ms/step - accuracy: 0.7178 - loss: 1.0144 - val_accuracy: 0.5671 - val_loss: 1.5848
+Epoch 3/15
+112/112 - 62s - 558ms/step - accuracy: 0.7531 - loss: 0.8654 - val_accuracy: 0.6205 - val_loss: 1.3794
+Epoch 4/15
+112/112 - 65s - 576ms/step - accuracy: 0.7817 - loss: 0.7387 - val_accuracy: 0.6329 - val_loss: 1.2850
+Epoch 5/15
+112/112 - 65s - 579ms/step - accuracy: 0.8061 - loss: 0.6516 - val_accuracy: 0.6507 - val_loss: 1.1960
+Epoch 6/15
+112/112 - 63s - 562ms/step - accuracy: 0.8170 - loss: 0.5939 - val_accuracy: 0.6740 - val_loss: 1.1197
+Epoch 7/15
+112/112 - 71s - 637ms/step - accuracy: 0.8338 - loss: 0.5333 - val_accuracy: 0.6699 - val_loss: 1.0915
+Epoch 8/15
+112/112 - 74s - 656ms/step - accuracy: 0.8425 - loss: 0.4955 - val_accuracy: 0.6822 - val_loss: 1.0626
+Epoch 9/15
+112/112 - 76s - 674ms/step - accuracy: 0.8590 - loss: 0.4519 - val_accuracy: 0.6836 - val_loss: 1.0719
+Epoch 10/15
+112/112 - 72s - 639ms/step - accuracy: 0.8669 - loss: 0.4123 - val_accuracy: 0.6877 - val_loss: 1.0584
+Epoch 11/15
+112/112 - 124s - 1s/step - accuracy: 0.8764 - loss: 0.3757 - val_accuracy: 0.6890 - val_loss: 1.0283
+Epoch 12/15
+112/112 - 221s - 2s/step - accuracy: 0.8812 - loss: 0.3477 - val_accuracy: 0.6904 - val_loss: 1.0265
+Epoch 13/15
+112/112 - 415s - 4s/step - accuracy: 0.8899 - loss: 0.3254 - val_accuracy: 0.6959 - val_loss: 1.0605
+Epoch 14/15
+112/112 - 179s - 2s/step - accuracy: 0.8983 - loss: 0.3072 - val_accuracy: 0.7137 - val_loss: 1.0251
+Epoch 15/15
+112/112 - 63s - 562ms/step - accuracy: 0.9033 - loss: 0.2858 - val_accuracy: 0.7137 - val_loss: 1.0013
+results/p7_PF_p3_efficientnet_b0/seed2 {'pd_test_tta': 60.36, 'fp_test_tta': 86.33, 'cds_tta': 68.73, 'selection_tta': 63.46, 'lab_check': 99.46}

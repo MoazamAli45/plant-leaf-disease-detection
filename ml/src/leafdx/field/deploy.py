@@ -1,6 +1,7 @@
-"""Export a Phase 6 fine-tuned model to the web app and the API.
+"""Export a Phase 6 or Phase 7 fine-tuned model to the web app and the API.
 
     python -m leafdx.field.deploy --run results/p6_ft_p3_mobilenet_v1_kall_replay50/seed0 --tta
+    python -m leafdx.field.deploy --run results/p7_PF-long_p3_efficientnet_b0/seed1 --tta
 
 1. loads ``model.keras`` from the run and checks it reproduces the run's saved predictions;
 2. evaluates it on the full leak-free lab test set (11,599 images) and on field-test, so the
@@ -8,7 +9,8 @@
    use test-time augmentation (4 views, as the app does), and single-view numbers are kept too;
 3. exports a SavedModel and a TF.js graph model with float16 weights (as in Phase 4), copies
    it to ``web/public/model`` and the Keras file to ``api/model``;
-4. writes ``docs/figures/phase6/deployed.json`` with every number the app shows.
+4. writes ``deployed.json`` (``docs/figures/phase6`` or ``phase7``) with every number the app
+   shows; for a Phase 7 run it adds the run's FieldPlant-test and CD&S results.
 
 Afterwards re-run the browser checks (docs/field.md, "Deployment").
 """
@@ -84,6 +86,33 @@ def graph_info(tfjs_dir: Path, label: str, tta: bool) -> dict:
     return info
 
 
+def fix_conv_bias_rank(tfjs_dir: Path) -> int:
+    """The converter folds batch normalisation into ``_FusedConv2D`` with a bias of shape
+    [1, 1, 1, C] (EfficientNetB0). WebGL and CPU accept it, but the WebAssembly backend only
+    accepts rank-1 biases, so the model fails there. The stored values are the same either way;
+    this rewrites the declared shape to [C] for biases used only by fused convolutions."""
+    f = tfjs_dir / "model.json"
+    j = json.loads(f.read_text())
+    nodes = j["modelTopology"]["node"]
+    uses: dict[str, list[tuple[str, int]]] = {}
+    for n in nodes:
+        for i, inp in enumerate(n.get("input", [])):
+            uses.setdefault(inp, []).append((n["op"], i))
+    fixed = 0
+    for group in j["weightsManifest"]:
+        for w in group["weights"]:
+            shape = w["shape"]
+            only_bias = all(
+                op in ("_FusedConv2D", "FusedDepthwiseConv2dNative") and i == 2
+                for op, i in uses.get(w["name"], [("", 0)])
+            )
+            if len(shape) == 4 and shape[:3] == [1, 1, 1] and only_bias:
+                w["shape"] = [shape[3]]
+                fixed += 1
+    f.write_text(json.dumps(j))
+    return fixed
+
+
 def update_service_worker(web: Path) -> str:
     """List the model files in the service worker's precache and derive its cache version
     from their content, so browsers drop a cached old model when the model changes."""
@@ -104,6 +133,17 @@ def update_service_worker(web: Path) -> str:
     return version
 
 
+def phase7_tests(info: dict, tta: bool) -> dict:
+    """FieldPlant-test and CD&S results of the run (same model, checked above)."""
+    m, t = info["metrics"], "_tta" if tta else ""
+    keep = ("n", "accuracy", "balanced_accuracy", "macro_f1", "ece", "corn_accuracy")
+    return {
+        "fieldplant_test": {k: v for k, v in m[f"fp_test{t}"].items() if k in keep},
+        "cds": {k: v for k, v in m[f"cds{t}"].items() if k in keep},
+        "selection_val": m[f"selection{t}"],
+    }
+
+
 def dir_mb(p: Path) -> float:
     return sum(f.stat().st_size for f in p.rglob("*") if f.is_file()) / 1e6
 
@@ -113,18 +153,21 @@ def main(argv: list[str] | None = None) -> None:
     p.add_argument("--run", type=Path, required=True)
     p.add_argument("--data-root", type=Path, default=Path("data"))
     p.add_argument("--cache", type=Path, default=Path("data/cache/p6"))
-    p.add_argument("--export", type=Path, default=Path("models/_export/p6_deployed"))
-    p.add_argument("--report", type=Path, default=Path("../docs/figures/phase6"))
+    p.add_argument("--export", type=Path, help="default: models/_export/p<phase>_deployed")
+    p.add_argument("--report", type=Path, help="default: ../docs/figures/phase<phase>")
     p.add_argument("--tta", action="store_true", help="the app averages 4 views (docs/field.md)")
     p.add_argument("--no-copy", action="store_true", help="export only; leave web/ and api/")
     a = p.parse_args(argv)
 
     info = json.loads((a.run / "metrics.json").read_text())
+    phase = info.get("phase", 6)
+    a.export = a.export or Path(f"models/_export/p{phase}_deployed")
+    a.report = a.report or Path(f"../docs/figures/phase{phase}")
     model = keras.models.load_model(a.run / "model.keras", compile=False)
 
-    # 1. the saved file reproduces the run
+    # 1. the saved file reproduces the run (PlantDoc field-val)
     val = fd.field("val", a.data_root, a.cache)
-    saved = np.load(a.run / "probs_field_val.npz")["probs"]
+    saved = np.load(a.run / ("probs_pd_val.npz" if phase == 7 else "probs_field_val.npz"))["probs"]
     diff = float(np.abs(predict(model, val) - saved).max())
     if diff > 1e-4:
         raise SystemExit(f"model.keras does not reproduce the run's predictions (max diff {diff})")
@@ -169,6 +212,7 @@ def main(argv: list[str] | None = None) -> None:
     label = {"p3_mobilenet_v1": "MobileNetV1", "p3_efficientnet_b0": "EfficientNetB0"}.get(
         info["model"], info["model"]
     )
+    print("conv biases reshaped to rank 1:", fix_conv_bias_rank(tfjs))
     graph_info(tfjs, label, a.tta)
     if not a.no_copy:
         web_model = ROOT / "web" / "public" / "model"
@@ -179,16 +223,26 @@ def main(argv: list[str] | None = None) -> None:
         api_model.mkdir(parents=True, exist_ok=True)
         shutil.copy(a.run / "model.keras", api_model / "inference.keras")
 
+    data = (
+        "labelled PlantDoc field-train images and FieldPlant leaf crops (at most 100 per class)"
+        if phase == 7
+        else "labelled PlantDoc field-train images"
+    )
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "run": str(a.run),
+        "phase": phase,
+        "phase7_method": info.get("method"),
         "base_model": info["model"],
-        "method": "fine-tuned on labelled PlantDoc field-train images, with lab replay"
+        "label": label,
+        "method": f"fine-tuned on {data}, with lab replay"
         + (", test-time augmentation (4 views)" if a.tta else ""),
         "tta": a.tta,
         "k_per_class": info.get("k") or "all",
         "seed": info["seed"],
-        "n_field_train": info["n_field_train"],
+        "n_field_train": info.get("n_train", 0) - info["n_lab_replay"]
+        if phase == 7
+        else info["n_field_train"],
         "n_lab_replay": info["n_lab_replay"],
         "lr": info["lr"],
         "best_epoch": info["best_epoch"],
@@ -206,6 +260,7 @@ def main(argv: list[str] | None = None) -> None:
             "ece": test_m["ece"],
         },
         "single_view": single,
+        "other_field_tests": phase7_tests(info, a.tta) if phase == 7 else None,
         "before_fine_tuning": previous_model(info["model"]),
         "tfjs_fp16_mb": round(dir_mb(tfjs), 2),
         "check_max_prob_diff_vs_run": diff,

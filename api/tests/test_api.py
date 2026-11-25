@@ -1,5 +1,5 @@
 """API tests. Most use a tiny stand-in model so they run anywhere; the last group runs the real
-exported MobileNetV1 when api/model/inference.keras exists."""
+exported deployed model when api/model/inference.keras exists."""
 
 import base64
 import io

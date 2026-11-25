@@ -374,10 +374,65 @@ def report(a: argparse.Namespace) -> None:
     print(table_md(s))
 
 
+def per_class(a: argparse.Namespace) -> None:
+    """Per-class accuracy (TTA) of the Phase 6 app model and the Phase 7 deployed model on
+    each test set, from saved predictions. Writes ``per_class_deployed.{csv,md}``."""
+    from leafdx.data.classes import display_name
+
+    out = Path("../docs/figures/phase7")
+    run = Path(json.loads((out / "deployed.json").read_text())["run"])
+    before_dir = a.results / "p7_ref_p6deployed" / "seed0"
+    rows = []
+    for name, file in [("PlantDoc", "pd_test"), ("FieldPlant", "fp_test"), ("CD&S", "cds")]:
+        before = np.load(before_dir / f"probs_{file}_tta.npz")
+        after = np.load(run / f"probs_{file}_tta.npz")
+        y = after["y"]
+        if not (y == before["y"]).all():
+            raise SystemExit(f"{file}: label order differs between the two runs")
+        for c in np.unique(y):
+            m = y == c
+            rows.append(
+                {
+                    "test_set": name,
+                    "class": display_name(PLANTVILLAGE_CLASSES[c]),
+                    "n": int(m.sum()),
+                    "phase6_app_acc": float((before["probs"][m].argmax(1) == c).mean() * 100),
+                    "deployed_acc": float((after["probs"][m].argmax(1) == c).mean() * 100),
+                }
+            )
+    df = pd.DataFrame(rows)
+    df["change_pp"] = df["deployed_acc"] - df["phase6_app_acc"]
+    order = {"PlantDoc": 0, "FieldPlant": 1, "CD&S": 2}
+    df = df.sort_values(
+        ["test_set", "deployed_acc"],
+        ascending=[True, False],
+        key=lambda c: c.map(order) if c.name == "test_set" else c,
+    )
+    df.to_csv(out / "per_class_deployed.csv", index=False, float_format="%.1f")
+    lines = []
+    for name, g in df.groupby("test_set", sort=False):
+        better, worse = int((g["change_pp"] > 0).sum()), int((g["change_pp"] < 0).sum())
+        lines += [
+            f"### {name} test: {better} classes better, {worse} worse, "
+            f"{len(g) - better - worse} unchanged",
+            "",
+            "| Class | Images | Phase 6 app model (%) | Deployed (%) | Change (pp) |",
+            "|---|---|---|---|---|",
+        ]
+        lines += [
+            f"| {r['class']} | {r['n']} | {r['phase6_app_acc']:.1f} | {r['deployed_acc']:.1f} "
+            f"| {r['change_pp']:+.1f} |"
+            for _, r in g.iterrows()
+        ]
+        lines.append("")
+    (out / "per_class_deployed.md").write_text("\n".join(lines))
+    print("\n".join(lines))
+
+
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
-    for name in ("run", "reference", "report", "add-cds", "diagnose"):
+    for name in ("run", "reference", "report", "add-cds", "diagnose", "per-class"):
         s = sub.add_parser(name)
         s.add_argument("--models", type=Path, default=Path("models"))
         s.add_argument("--results", type=Path, default=Path("results"))
@@ -395,6 +450,7 @@ def main(argv: list[str] | None = None) -> None:
         "report": report,
         "add-cds": add_cds,
         "diagnose": diagnose,
+        "per-class": per_class,
     }
     cmds[a.cmd](a)
 

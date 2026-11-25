@@ -4,7 +4,7 @@ import { AccuracyChart } from "@/components/accuracy-chart";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { modelSizeMb } from "@/lib/model-info";
-import { FIELD_ADAPTED, RESEARCH, type Row, meanSd, pct } from "@/lib/research";
+import { DEPLOYED, FIELD_ADAPTED, RESEARCH, type Row, meanSd, pct } from "@/lib/research";
 
 export const metadata: Metadata = {
   title: "Research",
@@ -40,6 +40,9 @@ export default function ResearchPage() {
   const deployedMb = modelSizeMb();
   const fa = RESEARCH.field_adaptation as { results: Row[]; split: { n_images: number; counts: Record<string, number> } } | null;
   const fieldRows = fieldTable(fa?.results);
+  const p7 = RESEARCH.phase7 as { results: Row[]; fieldplant_split: { n_crops: number } } | null;
+  const p7Rows = phase7Table(p7?.results);
+  const mnv1Deployed = DEPLOYED === "MobileNetV1";
 
   return (
     <div className="mx-auto max-w-4xl space-y-12">
@@ -141,8 +144,10 @@ export default function ResearchPage() {
 
       <Section title="6. The model in this app">
         <p>
-          MobileNetV1 was chosen for the browser: it generalises best to field photos among the
-          small models and survives compression well.
+          MobileNetV1 was chosen first for the browser: it generalises best to field photos among
+          the small models and survives compression well.
+          {!mnv1Deployed &&
+            ` After fine-tuning on field photos (sections 8 and 9), ${DEPLOYED} did clearly better on field photos, so the app now runs ${DEPLOYED} (${deployedMb} MB with float16 weights). The checks below are for MobileNetV1; the deployed model passed the same checks.`}
         </p>
         <SimpleTable
           head={["Format", "Size (MB)", "CPU latency (ms)", "Accuracy (%)"]}
@@ -152,7 +157,7 @@ export default function ResearchPage() {
           head={["TF.js weights", "Size (MB)", "Same answer as Keras", "WASM latency in Node (ms)"]}
           rows={["tfjs", "tfjs_fp16", "tfjs_uint8"].filter((k) => tfjs[k]).map((k) => {
             const r = tfjs[k].results[0];
-            const size = k === "tfjs_fp16" ? `${deployedMb} (deployed)` : sizeFor(tfjsSize, k);
+            const size = k === "tfjs_fp16" ? (mnv1Deployed ? `${deployedMb} (deployed)` : "–") : sizeFor(tfjsSize, k);
             return [k.replace("tfjs_", "").replace("tfjs", "float32"), size, pct(r.agreement_with_keras), r.latency_ms_median.toFixed(1)];
           })}
         />
@@ -194,10 +199,11 @@ export default function ResearchPage() {
             />
             {FIELD_ADAPTED && (
               <p className="text-sm text-muted-foreground">
-                This app uses MobileNetV1 fine-tuned on {FIELD_ADAPTED.n_field_train.toLocaleString()} field
-                photos{FIELD_ADAPTED.tta ? ", averaging four views of each photo" : ""}, chosen on field-val:{" "}
+                This app uses {DEPLOYED} fine-tuned on {FIELD_ADAPTED.n_field_train.toLocaleString()} field
+                photos{FIELD_ADAPTED.phase === 7 ? " (PlantDoc and FieldPlant, section 9)" : ""}
+                {FIELD_ADAPTED.tta ? ", averaging four views of each photo" : ""}, chosen on field-val:{" "}
                 {pct(FIELD_ADAPTED.field_test.accuracy)} on {FIELD_ADAPTED.field_test.n} held-out
-                field photos and {pct(FIELD_ADAPTED.lab_test_leak_free.accuracy)} on{" "}
+                PlantDoc field photos and {pct(FIELD_ADAPTED.lab_test_leak_free.accuracy)} on{" "}
                 {FIELD_ADAPTED.lab_test_leak_free.n.toLocaleString()} held-out lab photos.
               </p>
             )}
@@ -210,8 +216,61 @@ export default function ResearchPage() {
           <p className="text-muted-foreground">Pending.</p>
         )}
       </Section>
+
+      <Section title="9. More field data and a test from a new source">
+        {p7Rows.length ? (
+          <>
+            <p>
+              A second field dataset, FieldPlant (photos from plantations in Cameroon, CC BY 4.0),
+              added {p7?.fieldplant_split.n_crops.toLocaleString()} labelled leaf crops for seven
+              classes. Models were fine-tuned on PlantDoc alone (P) or on PlantDoc plus at most 100
+              FieldPlant crops per class (PF, and PF with longer training), three runs each. CD&amp;S,
+              corn photos from the United States, was never used for training or for any choice: it
+              tests the models on photos from a source they have not seen. All numbers average four
+              views per photo, as the app does; mean ± standard deviation over three runs.
+            </p>
+            <SimpleTable
+              head={["Model", "Field data", "Selection, val (%)", "PlantDoc test (%)", "FieldPlant test, balanced (%)", "CD&S (%)", "Lab check (%)"]}
+              rows={p7Rows}
+            />
+            <p className="text-sm text-muted-foreground">
+              The method was chosen on validation scores only. FieldPlant test photos come from the
+              same source as its training photos; CD&amp;S is the independent check, and covers corn
+              only. Protocol, overfitting checks and confidence intervals:{" "}
+              <a className="underline" href={`${REPO}/docs/field2.md`}>Phase 7 write-up</a>.
+            </p>
+          </>
+        ) : (
+          <p className="text-muted-foreground">Pending.</p>
+        )}
+      </Section>
     </div>
   );
+}
+
+const P7_DATA: Record<string, string> = {
+  reference: "none (before fine-tuning)",
+  p6deployed: "PlantDoc (previous app model)",
+  P: "PlantDoc",
+  PF: "PlantDoc + FieldPlant",
+  "PF-long": "PlantDoc + FieldPlant, longer training",
+};
+
+function phase7Table(rows: Row[] | undefined): string[][] {
+  if (!rows) return [];
+  const ms = (r: Row, k: string) => {
+    const m = Number(r[`${k}_mean`]);
+    const sd = Number(r[`${k}_std`]);
+    return Number(r.seeds) > 1 && Number.isFinite(sd) ? `${m.toFixed(1)} ± ${sd.toFixed(1)}` : m.toFixed(1);
+  };
+  return rows
+    .filter((r) => r.tta === "True")
+    .map((r) => {
+      const ref = r.run.startsWith("p7_ref_");
+      const key = ref ? (r.run.endsWith("p6deployed") ? "p6deployed" : "reference") : r.method;
+      const model = r.run.endsWith("p6deployed") ? "MobileNetV1" : labelFor(r.model);
+      return [model, P7_DATA[key] ?? key, ms(r, "selection"), ms(r, "pd_test_accuracy"), ms(r, "fp_test_balanced_accuracy"), ms(r, "cds_accuracy"), ms(r, "lab_check_accuracy")];
+    });
 }
 
 const FIELD_METHODS: Record<string, string> = {

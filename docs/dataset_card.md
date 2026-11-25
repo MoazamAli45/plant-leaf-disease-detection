@@ -19,6 +19,8 @@
 | Train / val / test (in-distribution) | New Plant Diseases Dataset (NPD) (Kaggle, 2018) | Kaggle version 2 (last updated 2018-11-18) | 87,867 (70,295 train + 17,572 valid; the archive stores every file twice in identical trees, and 33 unlabelled `test/` images are ignored) | "Data files © Original Authors": upstream PlantVillage terms apply |
 | Upstream of NPD | PlantVillage (Hughes and Salathé, 2015; Mohanty et al., 2016) | git `7f7ecc7` (leaf map only) | not downloaded | CC BY-SA 3.0 (see note) |
 | Field test set (out-of-distribution) | PlantDoc classification set (Singh et al., 2020) | git `5467f60` | 2,578 files extracted (from `ml/data/raw/PROVENANCE.json`) | CC BY 4.0 |
+| Field train / val / test (Phase 7) | FieldPlant (Moupojou et al., 2023), Roboflow export on Kaggle `bloox2/fieldplant` | archive SHA-256 `97b7fe8b…` (in `PROVENANCE.json`) | 2,320 leaf crops from 1,480 photos, 7 classes (`docs/figures/phase7/fieldplant_split.json`) | CC BY 4.0 (`README.dataset.txt` in the archive) |
+| Independent field test (Phase 7, test only) | CD&S (Ahmad et al., 2021), OSF `s6ru5`, `Dataset_Original` | per-file SHA-256 in `ml/manifests/cds/all.csv` | 1,020 corn photos, 2 classes | none stated; used only for evaluation, never redistributed |
 
 **License notes.**
 - **PlantVillage** licensing is reported inconsistently. The maintainers' own Hugging Face card
@@ -32,6 +34,12 @@
   Authors"), so it inherits PlantVillage's terms.
 - **PlantDoc** is CC BY 4.0 (confirmed with the GitHub license API for
   `pratikkayal/PlantDoc-Dataset`).
+- **FieldPlant** is CC BY 4.0, as stated in the `README.dataset.txt` of the Kaggle archive.
+  Its class names follow PlantDoc's; seven map to the model's classes
+  (`ml/resources/fieldplant_to_plantvillage.csv`). Each annotated leaf box becomes one image;
+  crops from one photo and from near-duplicate photos stay in one split (`docs/field2.md` §2).
+- **CD&S** states no licence on its OSF project (checked 2026-11-18), so it is used only to
+  test, never to train, and its images are not redistributed.
 - This repository never redistributes images. It ships download scripts and CSV manifests
   (file paths, labels and hashes) only.
   The one exception is the small sample grids in `docs/figures/eda/`. They show a few dataset

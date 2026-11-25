@@ -1,13 +1,14 @@
 "use client";
 
 /**
- * In-browser inference with TensorFlow.js. The model (MobileNetV1 fine-tuned on field photos,
- * docs/field.md; float16 weights, 6.55 MB) takes raw RGB pixels in [0, 255] at 224 x 224;
- * preprocessing is inside the model. Images never leave the device.
+ * In-browser inference with TensorFlow.js. The model (fine-tuned on field photos; backbone,
+ * graph node names and number of views in /model/leafdx.json; float16 weights) takes raw RGB
+ * pixels in [0, 255] at 224 x 224; preprocessing is inside the model. Images never leave the
+ * device.
  *
- * Verified against the Keras model in Node (docs/figures/phase6/tfjs_verify*.json): same top-1
- * class on 100/100 images (max probability difference 0.012), also with the 4-view test-time
- * augmentation (0.008).
+ * Verified against the Keras model in Node (docs/figures/phase7/tfjs_verify*.json, phase6 for
+ * the earlier MobileNetV1): same top-1 class as Keras, also with the 4-view test-time
+ * augmentation, and the same Grad-CAM maps.
  */
 
 import type * as TF from "@tensorflow/tfjs";

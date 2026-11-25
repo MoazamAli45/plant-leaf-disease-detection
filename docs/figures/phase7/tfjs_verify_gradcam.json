@@ -1,0 +1,11 @@
+{
+ "images": 100,
+ "reference": "Keras float32 model, tf.GradientTape (ml/src/leafdx/train/export_web.py)",
+ "browser": "TF.js float16 model, closed form (web/src/lib/gradcam.ts), wasm backend",
+ "resolution": "7 x 7, each map scaled to a maximum of 1",
+ "pearson_median": 0.9999969519605661,
+ "pearson_min": 0.9962399624011061,
+ "max_abs_diff_median": 0.0025339126586914062,
+ "max_abs_diff_max": 0.1024898961186409,
+ "same_hottest_cell": 0.99
+}

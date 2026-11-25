@@ -41,7 +41,7 @@ export default function AboutPage() {
           </li>
           <li>
             {FIELD_ADAPTED
-              ? `It was trained on lab photos of single leaves on plain backgrounds, then fine-tuned on ${FIELD_ADAPTED.n_field_train.toLocaleString()} labelled field photos from PlantDoc.`
+              ? `It was trained on lab photos of single leaves on plain backgrounds, then fine-tuned on ${FIELD_ADAPTED.n_field_train.toLocaleString()} labelled field photos from ${FIELD_ADAPTED.phase === 7 ? "PlantDoc and FieldPlant" : "PlantDoc"}.`
               : "It was trained on lab photos of single leaves on plain backgrounds."}
           </li>
           <li>

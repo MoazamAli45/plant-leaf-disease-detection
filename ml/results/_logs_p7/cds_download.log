@@ -1,0 +1,5 @@
+test gls 261
+test nlb 248
+train gls 262
+train nlb 249
+wrote manifests/cds/all.csv

@@ -72,6 +72,28 @@ for s in 0 1 2; do .venv/bin/python -m leafdx.field.run tta --run $R/seed$s; don
 .venv/bin/python -m leafdx.train.export_web research
 ```
 
+## 3c. More field data and an independent test (Phase 7)
+
+Protocol and results: [`field2.md`](field2.md). The FieldPlant archive (Kaggle
+`bloox2/fieldplant`, CC BY 4.0) goes to `data/downloads/fieldplant/fieldplant.zip`; CD&S is
+downloaded from OSF file by file with checksums (slow: OSF rate-limits). Training runs on a
+laptop CPU (about 10.5 hours of training, plus evaluation).
+
+```bash
+.venv/bin/python -m leafdx.data.extra_field fieldplant   # leaf crops + grouped split -> manifests/fieldplant/
+.venv/bin/python -m leafdx.data.extra_field cds --workers 2   # test only -> manifests/cds/all.csv
+bash results/_logs_p7/sweep.sh                         # references + P and PF, both models, 3 seeds
+bash results/_logs_p7/pflong.sh                        # PF-long (EfficientNetB0), CD&S, diagnostics, report
+# the chosen model (docs/field2.md §6.2) -> web/public/model, api/model, figures/phase7/deployed.json
+R=results/p7_PF-long_p3_efficientnet_b0/seed1
+.venv/bin/python -m leafdx.field.deploy --run $R --tta
+.venv/bin/python -m leafdx.field.phase7 per-class            # per_class_deployed.{csv,md}
+.venv/bin/python -m leafdx.train.export_web verify --model $R/model.keras
+(cd ../web && npm run verify-model && npx vitest run src/lib/__tests__/tta-model.test.ts \
+  src/lib/__tests__/gradcam-model.test.ts)
+.venv/bin/python -m leafdx.train.export_web research
+```
+
 ## 4. Export to the app
 
 The app now uses the Phase 6 model, exported by `leafdx.field.deploy` (§3b). The steps below

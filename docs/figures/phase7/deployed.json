@@ -1,0 +1,61 @@
+{
+ "generated_at": "2026-11-25T11:22:45+00:00",
+ "run": "results/p7_PF-long_p3_efficientnet_b0/seed1",
+ "phase": 7,
+ "phase7_method": "PF-long",
+ "base_model": "p3_efficientnet_b0",
+ "label": "EfficientNetB0",
+ "method": "fine-tuned on labelled PlantDoc field-train images and FieldPlant leaf crops (at most 100 per class), with lab replay, test-time augmentation (4 views)",
+ "tta": true,
+ "k_per_class": "all",
+ "seed": 1,
+ "n_field_train": 1668,
+ "n_lab_replay": 1900,
+ "lr": 3e-05,
+ "best_epoch": 15,
+ "lab_test_leak_free": {
+  "n": 11599,
+  "accuracy": 0.9903439951719976,
+  "macro_f1": 0.9893558573159991,
+  "ece": 0.004555630631483415
+ },
+ "field_test": {
+  "n": 898,
+  "accuracy": 0.6080178173719376,
+  "macro_f1": 0.573430428145382,
+  "crop_accuracy": 0.77728285077951,
+  "ece": 0.08561875274558375
+ },
+ "single_view": {
+  "lab_test_leak_free_accuracy": 0.9885334942667471,
+  "field_test_accuracy": 0.5701559020044543,
+  "field_test_macro_f1": 0.532087382016011,
+  "field_test_ece": 0.12886564315759258
+ },
+ "other_field_tests": {
+  "fieldplant_test": {
+   "n": 812,
+   "accuracy": 0.8657635467980296,
+   "macro_f1": 0.7556011428024064,
+   "ece": 0.04595387602234122,
+   "balanced_accuracy": 0.7731886077405982
+  },
+  "cds": {
+   "n": 1020,
+   "accuracy": 0.692156862745098,
+   "macro_f1": 0.6880414788373502,
+   "ece": 0.1324372047887129,
+   "balanced_accuracy": 0.699508715774571,
+   "corn_accuracy": 0.9990196078431373
+  },
+  "selection_val": 0.675153325775627
+ },
+ "before_fine_tuning": {
+  "model": "p3_efficientnet_b0, seed 42 (Phase 3)",
+  "lab_test_leak_free_accuracy": 0.9919820674196052,
+  "field_test_accuracy": 0.19265033407572382,
+  "field_test_ece": 0.5910399922217452
+ },
+ "tfjs_fp16_mb": 8.4,
+ "check_max_prob_diff_vs_run": 0.0
+}

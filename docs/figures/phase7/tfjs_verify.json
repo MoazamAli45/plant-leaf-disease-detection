@@ -1,0 +1,36 @@
+{
+ "model_dir": "web/public/model",
+ "node": "v20.20.2",
+ "tfjs": "4.22.0",
+ "keras_accuracy": {
+  "test": 0.9868421052631579,
+  "plantdoc": 0.7083333333333334
+ },
+ "results": [
+  {
+   "backend": "wasm",
+   "images": 100,
+   "agreement_with_keras": 1,
+   "max_abs_prob_diff": 0.006564140319824219,
+   "accuracy_test": 0.9868421052631579,
+   "accuracy_plantdoc": 0.7083333333333334,
+   "n_test": 76,
+   "n_plantdoc": 24,
+   "latency_ms_median": 28.260082999999668,
+   "latency_ms_p90": 29.121666000000005
+  },
+  {
+   "backend": "cpu",
+   "images": 100,
+   "agreement_with_keras": 1,
+   "max_abs_prob_diff": 0.006540477275848389,
+   "accuracy_test": 0.9868421052631579,
+   "accuracy_plantdoc": 0.7083333333333334,
+   "n_test": 76,
+   "n_plantdoc": 24,
+   "latency_ms_median": 2373.7075830000686,
+   "latency_ms_p90": 2474.639625000069
+  }
+ ],
+ "note": "cpu run made before conv biases were reshaped to rank 1 (same stored values); wasm after"
+}

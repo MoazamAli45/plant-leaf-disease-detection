@@ -22,12 +22,12 @@ export function pct(fraction: number, digits = 1): string {
   return `${(fraction * 100).toFixed(digits)}%`;
 }
 
-/** The deployed model and its headline numbers. */
-export const DEPLOYED = "MobileNetV1";
-
-/** A Phase 6 model fine-tuned on field photos, when one is deployed (docs/field.md). */
+/** A model fine-tuned on field photos, when one is deployed (docs/field.md, docs/field2.md). */
 export type FieldAdapted = {
   base_model: string;
+  /** Backbone name, e.g. "MobileNetV1" or "EfficientNetB0". */
+  label?: string;
+  phase?: number;
   k_per_class: number | string;
   seed: number;
   n_field_train: number;
@@ -36,9 +36,17 @@ export type FieldAdapted = {
   lab_test_leak_free: { n: number; accuracy: number };
   field_test: { n: number; accuracy: number; crop_accuracy: number; ece: number };
   tfjs_fp16_mb: number;
+  /** Phase 7: FieldPlant-test and the independent CD&S test (corn). */
+  other_field_tests?: {
+    fieldplant_test: { n: number; accuracy: number; balanced_accuracy: number };
+    cds: { n: number; accuracy: number; corn_accuracy: number };
+  } | null;
 };
 
 export const FIELD_ADAPTED = ((RESEARCH as { deployed?: FieldAdapted | null }).deployed ?? null) as FieldAdapted | null;
+
+/** The deployed model's backbone; MobileNetV1 before field adaptation (Phase 4). */
+export const DEPLOYED = FIELD_ADAPTED?.label ?? "MobileNetV1";
 
 export function headline() {
   const mn = mainResult(DEPLOYED);
@@ -51,7 +59,7 @@ export function headline() {
       field: { mean: FIELD_ADAPTED.field_test.accuracy * 100, sd: 0 },
       fieldImages: FIELD_ADAPTED.field_test.n,
       fieldSet: "held-out field photos (PlantDoc test split)",
-      modelLabel: `Deployed model: MobileNetV1 fine-tuned on labelled field photos${FIELD_ADAPTED.tta ? ", averaging 4 views per photo" : ""} (one training run).`,
+      modelLabel: `Deployed model: ${DEPLOYED} fine-tuned on labelled field photos${FIELD_ADAPTED.tta ? ", averaging 4 views per photo" : ""} (one training run).`,
       fieldAdapted: true,
     };
   }

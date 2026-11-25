@@ -96,7 +96,125 @@ test sets, as the "before" reference.
 
 ## 6. Results
 
-*Pending.*
+All numbers are read from `ml/results/p7_*/` (`figures/phase7/results.csv`, `runs.csv`,
+`diagnostics.csv`). "±" is the standard deviation over three seeds. All numbers in this table
+use test-time augmentation (4 views, as the app); the single-view rows are in `results.md`.
+
+### 6.1 Main table (TTA)
+
+| Model | Field training data | Selection (val) | PlantDoc test | FieldPlant test, balanced | CD&S | Lab check |
+|---|---|---|---|---|---|---|
+| MobileNetV1 | none (lab only) | 21.0 | 20.0 | 22.1 | 52.1 | 99.06 |
+| EfficientNetB0 | none (lab only) | 17.0 | 19.4 | 22.6 | 48.6 | 99.60 |
+| MobileNetV1 | PlantDoc (Phase 6 app model) | 42.1 | 54.3 | 24.9 | 60.0 | 97.99 |
+| MobileNetV1 | P | 38.3 ± 1.6 | 50.6 ± 1.3 | 27.7 ± 2.2 | 66.6 ± 4.9 | 97.59 |
+| MobileNetV1 | PF | 54.9 ± 1.1 | 50.6 ± 1.8 | 61.8 ± 0.9 | 60.9 ± 2.0 | 97.99 |
+| EfficientNetB0 | P | 39.5 ± 0.3 | 58.9 ± 0.7 | 27.9 ± 1.9 | 66.6 ± 3.0 | 99.33 |
+| EfficientNetB0 | PF | 63.1 ± 1.2 | 58.8 ± 1.7 | 74.8 ± 1.3 | 71.3 ± 2.3 | 99.33 |
+| EfficientNetB0 | **PF-long** | **64.8 ± 3.1** | **59.9 ± 1.1** | **74.2 ± 2.7** | **68.7 ± 2.6** | 99.42 |
+
+FieldPlant-test plain accuracy (TTA): EfficientNetB0 PF 85.3 ± 1.1, PF-long 85.4 ± 1.0;
+Phase 6 app model 50.0. CD&S corn accuracy (right crop) is 99.7–99.9% for every fine-tuned
+model; the errors are between its two corn diseases.
+
+PF-long was run because EfficientNetB0's PF runs had their best epoch at 12, 13 and 15 (§4);
+MobileNetV1's were at 7, 12 and 11, so it was not run for MobileNetV1. PF-long stopped at epochs
+19, 20 and 19 (best 14, 15, 14).
+
+### 6.2 Decision (validation only)
+
+- **Eligible:** all methods keep lab check within 2 pp of their starting model (EfficientNetB0
+  99.33–99.42 vs 99.60; MobileNetV1 97.59–97.99 vs 99.06).
+- **Best mean selection score:** EfficientNetB0 PF-long with TTA, 64.8 ± 3.1.
+- **Tie rule:** EfficientNetB0 PF without TTA (64.0 ± 0.5), PF-long without TTA (64.2) and PF
+  with TTA (63.1) are within 3.1 (the larger seed SD), so the train–validation gap decides.
+  The two methods' gaps are practically equal (PlantDoc 24.7 vs 24.5 pp; FieldPlant balanced
+  10.2 vs 10.7 pp; mean of the two 17.5 vs 17.6 pp), and the models are the same size, so the
+  higher selection score stands: **PF-long with TTA**.
+- **No lucky seed:** its mean (64.8) beats the Phase 6 app model (42.1).
+- **Seed:** seed 1 has the best selection score (67.5) and is deployed.
+- **Size:** TF.js float16 is 8.4 MB (limit 10 MB).
+
+### 6.3 The deployed model (EfficientNetB0, PF-long, seed 1, TTA)
+
+`figures/phase7/deployed.json`. Phase 6 app model (MobileNetV1) for comparison.
+
+| Test set | Images | Phase 6 app model | Deployed (95% CI) |
+|---|---|---|---|
+| PlantDoc field-test | 898 | 54.3 | **60.8** (57.6–64.1) |
+| FieldPlant test | 812 | 50.0 | **86.6** (84.2–88.9) |
+| FieldPlant test, balanced | 812 | 24.9 | **77.3** (71.4–84.9) |
+| CD&S (independent source) | 1,020 | 60.0 | **69.2** (66.7–72.2) |
+| Lab test, leak-free | 11,599 | 97.78 | **99.03** |
+
+Single view (no TTA): PlantDoc field-test 57.0%, lab 98.85%. PlantDoc field-test macro-F1 57.3,
+crop accuracy 77.7%, ECE 0.086. The seed-1 numbers are above the method's mean (59.9 on
+PlantDoc test): it was chosen on validation, so part of that is luck; the mean is the
+expected result of the method.
+
+**Browser checks** (`figures/phase7/tfjs_verify*.json`, 100 images: 76 lab, 24 PlantDoc
+field-test): the TF.js float16 model gives the same top class as Keras on all 100 with the
+WebAssembly and CPU backends (largest probability difference 0.007); the app's TTA agrees with
+the Python TTA on all 100 (largest difference 0.004); in-browser Grad-CAM has a median
+correlation of 0.999997 with TensorFlow's (minimum 0.996; same hottest cell on 99 of 100). One
+view takes 28 ms (median) with WebAssembly in Node. The converter stored 24 folded
+batch-normalisation biases with shape [1, 1, 1, C], which the WebAssembly backend rejects;
+`deploy.py` now declares them as [C] (same values) before the checks.
+
+**Per class** (`figures/phase7/per_class_deployed.md`, against the Phase 6 app model, TTA):
+- **PlantDoc test:** 17 of 28 classes better, 9 worse, 2 unchanged. The largest gains are
+  *Cherry: Healthy* (15 → 85%), *Corn: Gray leaf spot* (22 → 61%), *Tomato: Late blight*
+  (34 → 63%) and *Tomato: Early blight* (23 → 48%). The largest losses are *Tomato: Septoria
+  leaf spot* (65 → 49%), *Tomato: Leaf Mold* (72 → 56%), *Squash: Powdery mildew* (91 → 80%)
+  and *Apple: Cedar apple rust* (71 → 61%). Each test class has 19–65 images (one has 1), so a
+  change of 10 pp is often only 3–6 photos.
+- **FieldPlant test:** all 7 classes better, for example *Tomato: Healthy* 12 → 93% and
+  *Corn: Northern Leaf Blight* 64 → 86%. *Tomato: Mosaic virus* stays low (29%, 7 images).
+- **CD&S:** *Northern Leaf Blight* stays at 99%; *Gray leaf spot* rises from 24% to 41%, and
+  most of the remaining errors call it *Northern Leaf Blight* (246 of 523 photos). This
+  confusion between the two corn diseases is the main error on CD&S.
+
+### 6.4 Overfitting checks
+
+| Model, method | Best epoch | PlantDoc train − val (pp) | FieldPlant train − val, balanced (pp) |
+|---|---|---|---|
+| EfficientNetB0 PF-long | 14, 15, 14 | 22.8, 26.4, 25.1 | 5.0, 9.5, 16.2 |
+| EfficientNetB0 PF | 12, 13, 15 | 23.1, 24.8, 25.5 | 6.7, 11.2, 14.0 |
+| EfficientNetB0 P | 12, 11, 12 | 22.9, 22.1, 22.2 | – |
+| MobileNetV1 PF | 7, 12, 11 | 15.1, 16.3, 17.0 | 4.4, 9.9, 7.6 |
+
+- **There is a train–validation gap** of about 25 pp on PlantDoc: the model gets about 78% of
+  its own (unaugmented) PlantDoc training photos right and about 54% of the validation
+  photos. The gap is about the same for P, PF and PF-long, so the extra data and the longer
+  training did not make it worse. The larger network has a larger gap than MobileNetV1 (about
+  16 pp), but also higher validation and test accuracy.
+- **Early stopping guarded against overtraining.** Training stopped after the pooled
+  validation loss had not improved for 5 epochs, and the weights of the best epoch were
+  restored (`figures/phase7/loss_curves.png`).
+- **The choice did not overfit validation.** For the chosen method PlantDoc test accuracy
+  (59.9) is not below PlantDoc val accuracy (54.9), and on PlantDoc test it ranks first, as on
+  validation. On CD&S, PF (71.3) is slightly ahead of PF-long (68.7), within about one seed SD.
+- **On FieldPlant the gap is smaller** (5–16 pp), but FieldPlant test photos come from the
+  same plantations and photographers as its training photos.
+
+### 6.5 The independent test (CD&S)
+
+CD&S was never used for training or for any choice. Adding FieldPlant (which includes corn)
+raised CD&S accuracy for EfficientNetB0 from 66.6 (P) to 71.3 (PF) and 68.7 (PF-long); the
+Phase 6 app model gets 60.0 and the lab-only models about 50. So part of the FieldPlant gain
+carries over to photos from a third source. CD&S has only two classes (Gray leaf spot and
+Northern Leaf Blight, both corn), so it tests one crop, not the whole model.
+
+### 6.6 What this does and does not show
+
+- **More field data and a larger network both helped.** On PlantDoc test the larger network
+  adds about 8 pp (50.6 → 58.8 with the same data). FieldPlant data adds little on PlantDoc
+  test but much on FieldPlant and CD&S.
+- **FieldPlant numbers are in-source.** 85% on FieldPlant test is for photos like the training
+  photos; CD&S (69%) is closer to what a new user would see, for corn.
+- **Only seven classes have FieldPlant data**; the other 31 rely on PlantDoc alone.
+- **The model still makes many mistakes on field photos** (about 4 in 10 on PlantDoc test).
+
 
 ## 7. Deviations from this protocol
 

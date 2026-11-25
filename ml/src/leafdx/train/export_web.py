@@ -109,10 +109,25 @@ def research(out: Path) -> Path:
         if (p6 / "results.csv").exists()
         else None
     )
-    deployed = p6 / "deployed.json"
-    data["deployed"] = json.loads(deployed.read_text()) if deployed.exists() else None
     data["sources"]["field_adaptation"] = "docs/figures/phase6/results.csv, field_split.json"
-    data["sources"]["deployed"] = "docs/figures/phase6/deployed.json"
+    # Phase 7 (more field data, EfficientNetB0, independent CD&S test)
+    p7 = FIG / "phase7"
+    data["phase7"] = (
+        {
+            "results": _csv(p7 / "results.csv"),
+            "diagnostics": _csv(p7 / "diagnostics.csv"),
+            "fieldplant_split": json.loads((p7 / "fieldplant_split.json").read_text()),
+        }
+        if (p7 / "results.csv").exists()
+        else None
+    )
+    data["sources"]["phase7"] = "docs/figures/phase7/results.csv, diagnostics.csv"
+    # the deployed model: the latest phase that deployed one
+    deployed = next((d for d in (p7, p6) if (d / "deployed.json").exists()), None)
+    data["deployed"] = json.loads((deployed / "deployed.json").read_text()) if deployed else None
+    data["sources"]["deployed"] = (
+        str((deployed / "deployed.json").relative_to(FIG.parent.parent)) if deployed else None
+    )
     out.write_text(json.dumps(data, indent=1) + "\n")
     return out
 

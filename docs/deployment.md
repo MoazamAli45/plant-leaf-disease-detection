@@ -1,7 +1,7 @@
 # Deployment
 
 **Everything the app does runs in the user's browser**: the model (`web/public/model/`,
-6.6 MB) and the Grad-CAM heat maps. So the whole app is a website, and it can be hosted free
+8.4 MB) and the Grad-CAM heat maps. So the whole app is a website, and it can be hosted free
 on Vercel. No server, API or separate model hosting is needed.
 
 | Part | Where | Cost |

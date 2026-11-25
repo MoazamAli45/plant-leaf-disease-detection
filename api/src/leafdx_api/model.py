@@ -1,7 +1,7 @@
 """Model loading, prediction and Grad-CAM.
 
-The model is the float32 Keras file of the deployed MobileNetV1, fine-tuned on field photos
-(``ml/models/_export/p6_deployed/inference.keras``, docs/field.md): raw [0, 255] RGB in, 38
+The model is the float32 Keras file of the deployed model, EfficientNetB0 fine-tuned on field
+photos (``ml/models/_export/p7_deployed/inference.keras``, docs/field2.md): raw [0, 255] RGB in, 38
 probabilities out. Predictions average four views (test-time augmentation), exactly as the
 evaluation and the web app do. Grad-CAM uses the last convolutional block of the original
 view (the backbone for transfer models).
