@@ -1,0 +1,801 @@
+path,source_class,label,match,group,source
+raw/grape_gvlid/DATASET/Black rot/black rot009.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot010.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot011.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot012.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot014.jpg,Black rot,Grape___Black_rot,exact,2,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot015.jpg,Black rot,Grape___Black_rot,exact,2,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot016.jpg,Black rot,Grape___Black_rot,exact,2,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot017.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot018.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot019.jpg,Black rot,Grape___Black_rot,exact,2,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot022.jpg,Black rot,Grape___Black_rot,exact,1,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot024.jpg,Black rot,Grape___Black_rot,exact,2,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot025.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot027.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot028.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot029.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot030.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot031.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot032.jpg,Black rot,Grape___Black_rot,exact,3,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot044.jpg,Black rot,Grape___Black_rot,exact,5,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot045.jpg,Black rot,Grape___Black_rot,exact,5,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot048.jpg,Black rot,Grape___Black_rot,exact,5,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot049.jpg,Black rot,Grape___Black_rot,exact,6,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot052.jpg,Black rot,Grape___Black_rot,exact,6,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot053.jpg,Black rot,Grape___Black_rot,exact,6,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot055.jpg,Black rot,Grape___Black_rot,exact,6,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot056.jpg,Black rot,Grape___Black_rot,exact,6,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot069.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot070.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot072.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot074.jpg,Black rot,Grape___Black_rot,exact,10,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot075.jpg,Black rot,Grape___Black_rot,exact,10,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot076.jpg,Black rot,Grape___Black_rot,exact,10,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot083.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot084.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot085.jpg,Black rot,Grape___Black_rot,exact,10,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot086.jpg,Black rot,Grape___Black_rot,exact,10,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot091.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot092.jpg,Black rot,Grape___Black_rot,exact,9,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot094.jpg,Black rot,Grape___Black_rot,exact,10,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot097.jpg,Black rot,Grape___Black_rot,exact,12,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot100.jpg,Black rot,Grape___Black_rot,exact,12,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot102.jpg,Black rot,Grape___Black_rot,exact,13,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot103.jpg,Black rot,Grape___Black_rot,exact,13,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot104.jpg,Black rot,Grape___Black_rot,exact,13,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot105.jpg,Black rot,Grape___Black_rot,exact,12,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot106.jpg,Black rot,Grape___Black_rot,exact,12,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot107.jpg,Black rot,Grape___Black_rot,exact,13,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot108.jpg,Black rot,Grape___Black_rot,exact,13,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot110.jpg,Black rot,Grape___Black_rot,exact,12,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot112.jpg,Black rot,Grape___Black_rot,exact,13,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot199.jpg,Black rot,Grape___Black_rot,exact,24,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot202.jpg,Black rot,Grape___Black_rot,exact,24,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot209.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot210.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot211.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot212.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot214.jpg,Black rot,Grape___Black_rot,exact,24,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot218.jpg,Black rot,Grape___Black_rot,exact,27,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot219.jpg,Black rot,Grape___Black_rot,exact,27,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot232.jpg,Black rot,Grape___Black_rot,exact,27,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot235.jpg,Black rot,Grape___Black_rot,exact,30,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot236.jpg,Black rot,Grape___Black_rot,exact,30,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot241.jpg,Black rot,Grape___Black_rot,exact,24,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot244.jpg,Black rot,Grape___Black_rot,exact,32,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot250.jpg,Black rot,Grape___Black_rot,exact,30,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot251.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot253.jpg,Black rot,Grape___Black_rot,exact,24,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot262.jpg,Black rot,Grape___Black_rot,exact,24,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot263.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot265.jpg,Black rot,Grape___Black_rot,exact,27,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot266.jpg,Black rot,Grape___Black_rot,exact,26,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot267.jpg,Black rot,Grape___Black_rot,exact,30,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot268.jpg,Black rot,Grape___Black_rot,exact,27,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot280.jpg,Black rot,Grape___Black_rot,exact,30,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot281.jpg,Black rot,Grape___Black_rot,exact,30,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot284.jpg,Black rot,Grape___Black_rot,exact,32,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot289.jpg,Black rot,Grape___Black_rot,exact,32,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot292.jpg,Black rot,Grape___Black_rot,exact,35,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot293.jpg,Black rot,Grape___Black_rot,exact,35,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot307.jpg,Black rot,Grape___Black_rot,exact,37,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot308.jpg,Black rot,Grape___Black_rot,exact,37,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot309.jpg,Black rot,Grape___Black_rot,exact,37,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot310.jpg,Black rot,Grape___Black_rot,exact,37,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot319.jpg,Black rot,Grape___Black_rot,exact,35,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot321.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot322.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot323.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot324.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot367.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot385.jpg,Black rot,Grape___Black_rot,exact,52,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot386.jpg,Black rot,Grape___Black_rot,exact,52,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot387.jpg,Black rot,Grape___Black_rot,exact,52,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot388.jpg,Black rot,Grape___Black_rot,exact,52,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot398.jpg,Black rot,Grape___Black_rot,exact,55,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot399.jpg,Black rot,Grape___Black_rot,exact,55,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot415.jpg,Black rot,Grape___Black_rot,exact,59,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot416.jpg,Black rot,Grape___Black_rot,exact,59,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot417.jpg,Black rot,Grape___Black_rot,exact,59,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot418.jpg,Black rot,Grape___Black_rot,exact,59,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot423.jpg,Black rot,Grape___Black_rot,exact,61,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot424.jpg,Black rot,Grape___Black_rot,exact,61,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot435.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot455.jpg,Black rot,Grape___Black_rot,exact,52,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot458.jpg,Black rot,Grape___Black_rot,exact,65,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot459.jpg,Black rot,Grape___Black_rot,exact,65,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot460.jpg,Black rot,Grape___Black_rot,exact,65,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot470.jpg,Black rot,Grape___Black_rot,exact,65,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot475.jpg,Black rot,Grape___Black_rot,exact,65,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot483.jpg,Black rot,Grape___Black_rot,exact,70,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot484.jpg,Black rot,Grape___Black_rot,exact,70,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot485.jpg,Black rot,Grape___Black_rot,exact,70,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot487.jpg,Black rot,Grape___Black_rot,exact,71,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot488.jpg,Black rot,Grape___Black_rot,exact,71,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot497.jpg,Black rot,Grape___Black_rot,exact,65,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot506.jpg,Black rot,Grape___Black_rot,exact,71,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot514.jpg,Black rot,Grape___Black_rot,exact,55,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot525.jpg,Black rot,Grape___Black_rot,exact,70,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot528.jpg,Black rot,Grape___Black_rot,exact,59,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot529.jpg,Black rot,Grape___Black_rot,exact,71,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot537.jpg,Black rot,Grape___Black_rot,exact,55,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot549.jpg,Black rot,Grape___Black_rot,exact,59,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot550.jpg,Black rot,Grape___Black_rot,exact,70,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot552.jpg,Black rot,Grape___Black_rot,exact,71,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot562.jpg,Black rot,Grape___Black_rot,exact,37,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot566.jpg,Black rot,Grape___Black_rot,exact,39,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot587.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot588.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot589.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot590.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot591.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot592.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot594.jpg,Black rot,Grape___Black_rot,exact,76,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot607.jpg,Black rot,Grape___Black_rot,exact,55,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot608.jpg,Black rot,Grape___Black_rot,exact,52,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot622.jpg,Black rot,Grape___Black_rot,exact,55,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot637.jpg,Black rot,Grape___Black_rot,exact,61,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot642.jpg,Black rot,Grape___Black_rot,exact,61,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot654.jpg,Black rot,Grape___Black_rot,exact,80,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot656.jpg,Black rot,Grape___Black_rot,exact,80,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot658.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot659.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot660.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot666.jpg,Black rot,Grape___Black_rot,exact,83,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot668.jpg,Black rot,Grape___Black_rot,exact,83,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot671.jpg,Black rot,Grape___Black_rot,exact,80,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot673.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot674.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot677.jpg,Black rot,Grape___Black_rot,exact,84,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot679.jpg,Black rot,Grape___Black_rot,exact,84,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot680.jpg,Black rot,Grape___Black_rot,exact,84,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot682.jpg,Black rot,Grape___Black_rot,exact,83,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot685.jpg,Black rot,Grape___Black_rot,exact,80,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot687.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot688.jpg,Black rot,Grape___Black_rot,exact,80,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot690.jpg,Black rot,Grape___Black_rot,exact,81,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot691.jpg,Black rot,Grape___Black_rot,exact,84,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot694.jpg,Black rot,Grape___Black_rot,exact,83,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot695.jpg,Black rot,Grape___Black_rot,exact,84,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot696.jpg,Black rot,Grape___Black_rot,exact,84,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot697.jpg,Black rot,Grape___Black_rot,exact,85,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot699.jpg,Black rot,Grape___Black_rot,exact,85,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot701.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot702.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot703.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot704.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot705.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot706.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot707.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot708.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot709.jpg,Black rot,Grape___Black_rot,exact,88,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot711.jpg,Black rot,Grape___Black_rot,exact,88,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot712.jpg,Black rot,Grape___Black_rot,exact,88,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot713.jpg,Black rot,Grape___Black_rot,exact,85,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot714.jpg,Black rot,Grape___Black_rot,exact,85,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot715.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot716.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot717.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot718.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot719.jpg,Black rot,Grape___Black_rot,exact,88,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot721.jpg,Black rot,Grape___Black_rot,exact,85,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot729.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot730.jpg,Black rot,Grape___Black_rot,exact,86,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot731.jpg,Black rot,Grape___Black_rot,exact,88,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot732.jpg,Black rot,Grape___Black_rot,exact,87,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot734.jpg,Black rot,Grape___Black_rot,exact,88,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot737.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot738.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot739.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot740.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot741.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot742.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot743.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot744.jpg,Black rot,Grape___Black_rot,exact,90,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot753.jpg,Black rot,Grape___Black_rot,exact,92,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot754.jpg,Black rot,Grape___Black_rot,exact,92,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot766.jpg,Black rot,Grape___Black_rot,exact,92,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot777.jpg,Black rot,Grape___Black_rot,exact,95,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot781.jpg,Black rot,Grape___Black_rot,exact,95,grape_gvlid
+raw/grape_gvlid/DATASET/Black rot/black rot783.jpg,Black rot,Grape___Black_rot,exact,95,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca004.jpg,esca,Grape___Esca_(Black_Measles),exact,101,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca020.jpg,esca,Grape___Esca_(Black_Measles),exact,117,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca021.jpg,esca,Grape___Esca_(Black_Measles),exact,118,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca022.jpg,esca,Grape___Esca_(Black_Measles),exact,119,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca033.jpg,esca,Grape___Esca_(Black_Measles),exact,130,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca034.jpg,esca,Grape___Esca_(Black_Measles),exact,131,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca039.jpg,esca,Grape___Esca_(Black_Measles),exact,136,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca043.jpg,esca,Grape___Esca_(Black_Measles),exact,140,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca044.jpg,esca,Grape___Esca_(Black_Measles),exact,141,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca049.jpg,esca,Grape___Esca_(Black_Measles),exact,146,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca056.jpg,esca,Grape___Esca_(Black_Measles),exact,153,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca062.jpg,esca,Grape___Esca_(Black_Measles),exact,159,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca064.jpg,esca,Grape___Esca_(Black_Measles),exact,161,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca069.jpg,esca,Grape___Esca_(Black_Measles),exact,166,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca070.jpg,esca,Grape___Esca_(Black_Measles),exact,167,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca072.jpg,esca,Grape___Esca_(Black_Measles),exact,169,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca074.jpg,esca,Grape___Esca_(Black_Measles),exact,171,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca079.jpg,esca,Grape___Esca_(Black_Measles),exact,176,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca084.jpg,esca,Grape___Esca_(Black_Measles),exact,181,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca087.jpg,esca,Grape___Esca_(Black_Measles),exact,184,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca090.jpg,esca,Grape___Esca_(Black_Measles),exact,187,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca093.jpg,esca,Grape___Esca_(Black_Measles),exact,190,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca096.jpg,esca,Grape___Esca_(Black_Measles),exact,193,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca097.jpg,esca,Grape___Esca_(Black_Measles),exact,194,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca115.jpg,esca,Grape___Esca_(Black_Measles),exact,212,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca126.jpg,esca,Grape___Esca_(Black_Measles),exact,223,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca129.jpg,esca,Grape___Esca_(Black_Measles),exact,226,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca131.jpg,esca,Grape___Esca_(Black_Measles),exact,228,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca133.jpg,esca,Grape___Esca_(Black_Measles),exact,230,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca136.jpg,esca,Grape___Esca_(Black_Measles),exact,233,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca137.jpg,esca,Grape___Esca_(Black_Measles),exact,234,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca142.jpg,esca,Grape___Esca_(Black_Measles),exact,239,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca143.jpg,esca,Grape___Esca_(Black_Measles),exact,240,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca150.jpg,esca,Grape___Esca_(Black_Measles),exact,247,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca157.jpg,esca,Grape___Esca_(Black_Measles),exact,254,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca168.jpg,esca,Grape___Esca_(Black_Measles),exact,265,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca175.jpg,esca,Grape___Esca_(Black_Measles),exact,272,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca181.jpg,esca,Grape___Esca_(Black_Measles),exact,278,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca182.jpg,esca,Grape___Esca_(Black_Measles),exact,279,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca186.jpg,esca,Grape___Esca_(Black_Measles),exact,283,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca188.jpg,esca,Grape___Esca_(Black_Measles),exact,285,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca191.jpg,esca,Grape___Esca_(Black_Measles),exact,288,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca195.jpg,esca,Grape___Esca_(Black_Measles),exact,292,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca201.jpg,esca,Grape___Esca_(Black_Measles),exact,298,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca206.jpg,esca,Grape___Esca_(Black_Measles),exact,303,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca210.jpg,esca,Grape___Esca_(Black_Measles),exact,307,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca216.jpg,esca,Grape___Esca_(Black_Measles),exact,313,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca219.jpg,esca,Grape___Esca_(Black_Measles),exact,316,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca220.jpg,esca,Grape___Esca_(Black_Measles),exact,317,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca226.jpg,esca,Grape___Esca_(Black_Measles),exact,323,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca230.jpg,esca,Grape___Esca_(Black_Measles),exact,327,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca242.jpg,esca,Grape___Esca_(Black_Measles),exact,339,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca254.jpg,esca,Grape___Esca_(Black_Measles),exact,350,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca255.jpg,esca,Grape___Esca_(Black_Measles),exact,351,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca265.jpg,esca,Grape___Esca_(Black_Measles),exact,361,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca266.jpg,esca,Grape___Esca_(Black_Measles),exact,362,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca269.jpg,esca,Grape___Esca_(Black_Measles),exact,365,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca273.jpg,esca,Grape___Esca_(Black_Measles),exact,369,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca275.jpg,esca,Grape___Esca_(Black_Measles),exact,371,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca278.jpg,esca,Grape___Esca_(Black_Measles),exact,374,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca279.jpg,esca,Grape___Esca_(Black_Measles),exact,375,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca280.jpg,esca,Grape___Esca_(Black_Measles),exact,376,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca286.jpg,esca,Grape___Esca_(Black_Measles),exact,382,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca287.jpg,esca,Grape___Esca_(Black_Measles),exact,383,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca294.jpg,esca,Grape___Esca_(Black_Measles),exact,390,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca295.jpg,esca,Grape___Esca_(Black_Measles),exact,391,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca296.jpg,esca,Grape___Esca_(Black_Measles),exact,392,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca297.jpg,esca,Grape___Esca_(Black_Measles),exact,393,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca299.jpg,esca,Grape___Esca_(Black_Measles),exact,395,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca301.jpg,esca,Grape___Esca_(Black_Measles),exact,397,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca302.jpg,esca,Grape___Esca_(Black_Measles),exact,398,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca309.jpg,esca,Grape___Esca_(Black_Measles),exact,405,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca315.jpg,esca,Grape___Esca_(Black_Measles),exact,411,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca319.jpg,esca,Grape___Esca_(Black_Measles),exact,415,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca321.jpg,esca,Grape___Esca_(Black_Measles),exact,417,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca325.jpg,esca,Grape___Esca_(Black_Measles),exact,421,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca335.jpg,esca,Grape___Esca_(Black_Measles),exact,431,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca337.jpg,esca,Grape___Esca_(Black_Measles),exact,433,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca340.jpg,esca,Grape___Esca_(Black_Measles),exact,436,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca342.jpg,esca,Grape___Esca_(Black_Measles),exact,438,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca347.jpg,esca,Grape___Esca_(Black_Measles),exact,443,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca348.jpg,esca,Grape___Esca_(Black_Measles),exact,444,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca351.jpg,esca,Grape___Esca_(Black_Measles),exact,447,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca361.jpg,esca,Grape___Esca_(Black_Measles),exact,457,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca368.jpg,esca,Grape___Esca_(Black_Measles),exact,464,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca375.jpg,esca,Grape___Esca_(Black_Measles),exact,471,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca377.jpg,esca,Grape___Esca_(Black_Measles),exact,473,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca378.jpg,esca,Grape___Esca_(Black_Measles),exact,474,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca381.jpg,esca,Grape___Esca_(Black_Measles),exact,477,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca383.jpg,esca,Grape___Esca_(Black_Measles),exact,479,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca386.jpg,esca,Grape___Esca_(Black_Measles),exact,482,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca388.jpg,esca,Grape___Esca_(Black_Measles),exact,484,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca399.jpg,esca,Grape___Esca_(Black_Measles),exact,495,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca400.jpg,esca,Grape___Esca_(Black_Measles),exact,496,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca407.jpg,esca,Grape___Esca_(Black_Measles),exact,503,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca409.jpg,esca,Grape___Esca_(Black_Measles),exact,505,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca419.jpg,esca,Grape___Esca_(Black_Measles),exact,515,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca424.jpg,esca,Grape___Esca_(Black_Measles),exact,520,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca427.jpg,esca,Grape___Esca_(Black_Measles),exact,523,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca428.jpg,esca,Grape___Esca_(Black_Measles),exact,524,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca429.jpg,esca,Grape___Esca_(Black_Measles),exact,525,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca430.jpg,esca,Grape___Esca_(Black_Measles),exact,526,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca431.jpg,esca,Grape___Esca_(Black_Measles),exact,527,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca433.jpg,esca,Grape___Esca_(Black_Measles),exact,529,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca440.jpg,esca,Grape___Esca_(Black_Measles),exact,536,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca453.jpg,esca,Grape___Esca_(Black_Measles),exact,549,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca458.jpg,esca,Grape___Esca_(Black_Measles),exact,554,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca461.jpg,esca,Grape___Esca_(Black_Measles),exact,557,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca468.jpg,esca,Grape___Esca_(Black_Measles),exact,564,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca469.jpg,esca,Grape___Esca_(Black_Measles),exact,565,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca475.jpg,esca,Grape___Esca_(Black_Measles),exact,571,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca486.jpg,esca,Grape___Esca_(Black_Measles),exact,582,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca488.jpg,esca,Grape___Esca_(Black_Measles),exact,584,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca489.jpg,esca,Grape___Esca_(Black_Measles),exact,585,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca496.jpg,esca,Grape___Esca_(Black_Measles),exact,592,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca497.jpg,esca,Grape___Esca_(Black_Measles),exact,593,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca498.jpg,esca,Grape___Esca_(Black_Measles),exact,594,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca499.jpg,esca,Grape___Esca_(Black_Measles),exact,595,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca508.jpg,esca,Grape___Esca_(Black_Measles),exact,604,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca509.jpg,esca,Grape___Esca_(Black_Measles),exact,605,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca514.jpg,esca,Grape___Esca_(Black_Measles),exact,610,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca525.jpg,esca,Grape___Esca_(Black_Measles),exact,621,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca526.jpg,esca,Grape___Esca_(Black_Measles),exact,622,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca530.jpg,esca,Grape___Esca_(Black_Measles),exact,626,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca536.jpg,esca,Grape___Esca_(Black_Measles),exact,632,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca538.jpg,esca,Grape___Esca_(Black_Measles),exact,634,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca540.jpg,esca,Grape___Esca_(Black_Measles),exact,636,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca542.jpg,esca,Grape___Esca_(Black_Measles),exact,638,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca549.jpg,esca,Grape___Esca_(Black_Measles),exact,645,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca550.jpg,esca,Grape___Esca_(Black_Measles),exact,646,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca553.jpg,esca,Grape___Esca_(Black_Measles),exact,649,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca556.jpg,esca,Grape___Esca_(Black_Measles),exact,652,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca562.jpg,esca,Grape___Esca_(Black_Measles),exact,658,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca565.jpg,esca,Grape___Esca_(Black_Measles),exact,661,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca569.jpg,esca,Grape___Esca_(Black_Measles),exact,665,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca570.jpg,esca,Grape___Esca_(Black_Measles),exact,666,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca571.jpg,esca,Grape___Esca_(Black_Measles),exact,667,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca575.jpg,esca,Grape___Esca_(Black_Measles),exact,671,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca576.jpg,esca,Grape___Esca_(Black_Measles),exact,672,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca582.jpg,esca,Grape___Esca_(Black_Measles),exact,678,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca586.jpg,esca,Grape___Esca_(Black_Measles),exact,682,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca588.jpg,esca,Grape___Esca_(Black_Measles),exact,684,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca597.jpg,esca,Grape___Esca_(Black_Measles),exact,693,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca606.jpg,esca,Grape___Esca_(Black_Measles),exact,702,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca612.jpg,esca,Grape___Esca_(Black_Measles),exact,708,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca614.jpg,esca,Grape___Esca_(Black_Measles),exact,710,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca624.jpg,esca,Grape___Esca_(Black_Measles),exact,720,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca627.jpg,esca,Grape___Esca_(Black_Measles),exact,723,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca630.jpg,esca,Grape___Esca_(Black_Measles),exact,726,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca635.jpg,esca,Grape___Esca_(Black_Measles),exact,731,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca639.jpg,esca,Grape___Esca_(Black_Measles),exact,735,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca646.jpg,esca,Grape___Esca_(Black_Measles),exact,742,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca655.jpg,esca,Grape___Esca_(Black_Measles),exact,751,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca659.jpg,esca,Grape___Esca_(Black_Measles),exact,755,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca661.jpg,esca,Grape___Esca_(Black_Measles),exact,757,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca663.jpg,esca,Grape___Esca_(Black_Measles),exact,759,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca665.jpg,esca,Grape___Esca_(Black_Measles),exact,761,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca668.jpg,esca,Grape___Esca_(Black_Measles),exact,764,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca671.jpg,esca,Grape___Esca_(Black_Measles),exact,767,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca678.jpg,esca,Grape___Esca_(Black_Measles),exact,774,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca679.jpg,esca,Grape___Esca_(Black_Measles),exact,775,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca690.jpg,esca,Grape___Esca_(Black_Measles),exact,786,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca699.jpg,esca,Grape___Esca_(Black_Measles),exact,795,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca706.jpg,esca,Grape___Esca_(Black_Measles),exact,802,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca716.jpg,esca,Grape___Esca_(Black_Measles),exact,812,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca724.jpg,esca,Grape___Esca_(Black_Measles),exact,820,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca730.jpg,esca,Grape___Esca_(Black_Measles),exact,826,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca732.jpg,esca,Grape___Esca_(Black_Measles),exact,828,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca738.jpg,esca,Grape___Esca_(Black_Measles),exact,834,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca740.jpg,esca,Grape___Esca_(Black_Measles),exact,836,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca750.jpg,esca,Grape___Esca_(Black_Measles),exact,846,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca751.jpg,esca,Grape___Esca_(Black_Measles),exact,847,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca758.jpg,esca,Grape___Esca_(Black_Measles),exact,854,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca760.jpg,esca,Grape___Esca_(Black_Measles),exact,856,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca763.jpg,esca,Grape___Esca_(Black_Measles),exact,859,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca772.jpg,esca,Grape___Esca_(Black_Measles),exact,868,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca773.jpg,esca,Grape___Esca_(Black_Measles),exact,869,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca778.jpg,esca,Grape___Esca_(Black_Measles),exact,874,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca788.jpg,esca,Grape___Esca_(Black_Measles),exact,884,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca794.jpg,esca,Grape___Esca_(Black_Measles),exact,890,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca800.jpg,esca,Grape___Esca_(Black_Measles),exact,896,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca801.jpg,esca,Grape___Esca_(Black_Measles),exact,897,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca804.jpg,esca,Grape___Esca_(Black_Measles),exact,900,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca813.jpg,esca,Grape___Esca_(Black_Measles),exact,909,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca819.jpg,esca,Grape___Esca_(Black_Measles),exact,915,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca825.jpg,esca,Grape___Esca_(Black_Measles),exact,921,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca827.jpg,esca,Grape___Esca_(Black_Measles),exact,923,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca828.jpg,esca,Grape___Esca_(Black_Measles),exact,924,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca831.jpg,esca,Grape___Esca_(Black_Measles),exact,927,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca834.jpg,esca,Grape___Esca_(Black_Measles),exact,930,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca837.jpg,esca,Grape___Esca_(Black_Measles),exact,933,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca840.jpg,esca,Grape___Esca_(Black_Measles),exact,936,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca846.jpg,esca,Grape___Esca_(Black_Measles),exact,942,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca849.jpg,esca,Grape___Esca_(Black_Measles),exact,945,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca851.jpg,esca,Grape___Esca_(Black_Measles),exact,947,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca861.jpg,esca,Grape___Esca_(Black_Measles),exact,957,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca863.jpg,esca,Grape___Esca_(Black_Measles),exact,959,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca867.jpg,esca,Grape___Esca_(Black_Measles),exact,963,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca879.jpg,esca,Grape___Esca_(Black_Measles),exact,975,grape_gvlid
+raw/grape_gvlid/DATASET/esca/esca882.jpg,esca,Grape___Esca_(Black_Measles),exact,978,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy002.jpg,healthy,Grape___healthy,exact,985,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy015.jpg,healthy,Grape___healthy,exact,998,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy029.jpg,healthy,Grape___healthy,exact,1012,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy032.jpg,healthy,Grape___healthy,exact,1015,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy034.jpg,healthy,Grape___healthy,exact,1017,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy040.jpg,healthy,Grape___healthy,exact,1023,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy042.jpg,healthy,Grape___healthy,exact,1025,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy044.jpg,healthy,Grape___healthy,exact,1027,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy045.jpg,healthy,Grape___healthy,exact,1028,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy050.jpg,healthy,Grape___healthy,exact,1033,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy057.jpg,healthy,Grape___healthy,exact,1040,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy064.jpg,healthy,Grape___healthy,exact,1047,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy065.jpg,healthy,Grape___healthy,exact,1048,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy072.jpg,healthy,Grape___healthy,exact,1055,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy086.jpg,healthy,Grape___healthy,exact,1069,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy092.jpg,healthy,Grape___healthy,exact,1075,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy093.jpg,healthy,Grape___healthy,exact,1076,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy100.jpg,healthy,Grape___healthy,exact,1083,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1002.jpg,healthy,Grape___healthy,exact,1086,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1014.jpg,healthy,Grape___healthy,exact,1099,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1021.jpg,healthy,Grape___healthy,exact,1107,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1022.jpg,healthy,Grape___healthy,exact,1108,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1026.jpg,healthy,Grape___healthy,exact,1112,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy103.jpg,healthy,Grape___healthy,exact,1116,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1034.jpg,healthy,Grape___healthy,exact,1121,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1038.jpg,healthy,Grape___healthy,exact,1125,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1041.jpg,healthy,Grape___healthy,exact,1129,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1045.jpg,healthy,Grape___healthy,exact,1133,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1046.jpg,healthy,Grape___healthy,exact,1134,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1047.jpg,healthy,Grape___healthy,exact,1135,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1051.jpg,healthy,Grape___healthy,exact,1140,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1059.jpg,healthy,Grape___healthy,exact,1148,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy106.jpg,healthy,Grape___healthy,exact,1149,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1063.jpg,healthy,Grape___healthy,exact,1153,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1064.jpg,healthy,Grape___healthy,exact,1154,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1068.jpg,healthy,Grape___healthy,exact,1158,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1070.jpg,healthy,Grape___healthy,exact,1161,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1071.jpg,healthy,Grape___healthy,exact,1162,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1078.jpg,healthy,Grape___healthy,exact,1169,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy108.jpg,healthy,Grape___healthy,exact,1171,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1084.jpg,healthy,Grape___healthy,exact,1176,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1103.jpg,healthy,Grape___healthy,exact,1197,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy1106.jpg,healthy,Grape___healthy,exact,1200,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy113.jpg,healthy,Grape___healthy,exact,1206,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy117.jpg,healthy,Grape___healthy,exact,1210,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy126.jpg,healthy,Grape___healthy,exact,1219,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy127.jpg,healthy,Grape___healthy,exact,1220,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy129.jpg,healthy,Grape___healthy,exact,1222,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy133.jpg,healthy,Grape___healthy,exact,1226,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy142.jpg,healthy,Grape___healthy,exact,1235,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy147.jpg,healthy,Grape___healthy,exact,1240,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy153.jpg,healthy,Grape___healthy,exact,1246,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy169.jpg,healthy,Grape___healthy,exact,1262,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy171.jpg,healthy,Grape___healthy,exact,1264,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy178.jpg,healthy,Grape___healthy,exact,1271,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy180.jpg,healthy,Grape___healthy,exact,1273,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy186.jpg,healthy,Grape___healthy,exact,1279,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy193.jpg,healthy,Grape___healthy,exact,1286,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy198.jpg,healthy,Grape___healthy,exact,1291,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy205.jpg,healthy,Grape___healthy,exact,1298,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy210.jpg,healthy,Grape___healthy,exact,1303,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy215.jpg,healthy,Grape___healthy,exact,1308,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy226.jpg,healthy,Grape___healthy,exact,1319,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy231.jpg,healthy,Grape___healthy,exact,1324,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy234.jpg,healthy,Grape___healthy,exact,1327,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy235.jpg,healthy,Grape___healthy,exact,1328,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy244.jpg,healthy,Grape___healthy,exact,1337,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy249.jpg,healthy,Grape___healthy,exact,1342,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy251.jpg,healthy,Grape___healthy,exact,1344,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy253.jpg,healthy,Grape___healthy,exact,1346,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy255.jpg,healthy,Grape___healthy,exact,1348,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy274.jpg,healthy,Grape___healthy,exact,1367,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy278.jpg,healthy,Grape___healthy,exact,1371,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy286.jpg,healthy,Grape___healthy,exact,1379,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy291.jpg,healthy,Grape___healthy,exact,1384,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy297.jpg,healthy,Grape___healthy,exact,1390,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy304.jpg,healthy,Grape___healthy,exact,1397,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy305.jpg,healthy,Grape___healthy,exact,1398,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy306.jpg,healthy,Grape___healthy,exact,1399,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy307.jpg,healthy,Grape___healthy,exact,1400,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy309.jpg,healthy,Grape___healthy,exact,1402,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy313.jpg,healthy,Grape___healthy,exact,1406,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy321.jpg,healthy,Grape___healthy,exact,1414,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy322.jpg,healthy,Grape___healthy,exact,1415,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy326.jpg,healthy,Grape___healthy,exact,1419,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy335.jpg,healthy,Grape___healthy,exact,1428,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy336.jpg,healthy,Grape___healthy,exact,1429,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy344.jpg,healthy,Grape___healthy,exact,1437,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy347.jpg,healthy,Grape___healthy,exact,1440,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy349.jpg,healthy,Grape___healthy,exact,1442,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy351.jpg,healthy,Grape___healthy,exact,1444,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy353.jpg,healthy,Grape___healthy,exact,1446,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy366.jpg,healthy,Grape___healthy,exact,1459,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy371.jpg,healthy,Grape___healthy,exact,1464,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy375.jpg,healthy,Grape___healthy,exact,1468,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy377.jpg,healthy,Grape___healthy,exact,1470,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy380.jpg,healthy,Grape___healthy,exact,1473,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy398.jpg,healthy,Grape___healthy,exact,1491,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy400.jpg,healthy,Grape___healthy,exact,1493,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy403.jpg,healthy,Grape___healthy,exact,1496,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy410.jpg,healthy,Grape___healthy,exact,1503,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy415.jpg,healthy,Grape___healthy,exact,1508,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy416.jpg,healthy,Grape___healthy,exact,1509,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy424.jpg,healthy,Grape___healthy,exact,1517,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy428.jpg,healthy,Grape___healthy,exact,1521,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy433.jpg,healthy,Grape___healthy,exact,1526,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy441.jpg,healthy,Grape___healthy,exact,1534,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy444.jpg,healthy,Grape___healthy,exact,1537,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy453.jpg,healthy,Grape___healthy,exact,1546,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy458.jpg,healthy,Grape___healthy,exact,1551,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy468.jpg,healthy,Grape___healthy,exact,1561,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy477.jpg,healthy,Grape___healthy,exact,1570,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy479.jpg,healthy,Grape___healthy,exact,1572,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy480.jpg,healthy,Grape___healthy,exact,1573,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy483.jpg,healthy,Grape___healthy,exact,1576,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy484.jpg,healthy,Grape___healthy,exact,1577,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy494.jpg,healthy,Grape___healthy,exact,1587,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy503.jpg,healthy,Grape___healthy,exact,1595,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy504.jpg,healthy,Grape___healthy,exact,1596,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy515.jpg,healthy,Grape___healthy,exact,1607,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy517.jpg,healthy,Grape___healthy,exact,1609,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy523.jpg,healthy,Grape___healthy,exact,1615,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy524.jpg,healthy,Grape___healthy,exact,1616,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy527.jpg,healthy,Grape___healthy,exact,1619,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy530.jpg,healthy,Grape___healthy,exact,1622,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy532.jpg,healthy,Grape___healthy,exact,1624,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy540.jpg,healthy,Grape___healthy,exact,1632,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy551.jpg,healthy,Grape___healthy,exact,1643,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy554.jpg,healthy,Grape___healthy,exact,1646,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy555.jpg,healthy,Grape___healthy,exact,1647,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy557.jpg,healthy,Grape___healthy,exact,1649,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy559.jpg,healthy,Grape___healthy,exact,1651,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy564.jpg,healthy,Grape___healthy,exact,1656,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy577.jpg,healthy,Grape___healthy,exact,1669,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy583.jpg,healthy,Grape___healthy,exact,1675,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy587.jpg,healthy,Grape___healthy,exact,1679,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy588.jpg,healthy,Grape___healthy,exact,1680,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy592.jpg,healthy,Grape___healthy,exact,1684,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy593.jpg,healthy,Grape___healthy,exact,1685,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy601.jpg,healthy,Grape___healthy,exact,1693,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy609.jpg,healthy,Grape___healthy,exact,1701,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy613.jpg,healthy,Grape___healthy,exact,1705,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy614.jpg,healthy,Grape___healthy,exact,1706,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy619.jpg,healthy,Grape___healthy,exact,1711,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy623.jpg,healthy,Grape___healthy,exact,1715,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy624.jpg,healthy,Grape___healthy,exact,1716,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy633.jpg,healthy,Grape___healthy,exact,1725,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy637.jpg,healthy,Grape___healthy,exact,1729,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy646.jpg,healthy,Grape___healthy,exact,1736,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy652.jpg,healthy,Grape___healthy,exact,1740,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy668.jpg,healthy,Grape___healthy,exact,1751,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy684.jpg,healthy,Grape___healthy,exact,1763,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy696.jpg,healthy,Grape___healthy,exact,1773,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy697.jpg,healthy,Grape___healthy,exact,1774,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy700.jpg,healthy,Grape___healthy,exact,1777,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy720.jpg,healthy,Grape___healthy,exact,1796,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy725.jpg,healthy,Grape___healthy,exact,1801,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy733.jpg,healthy,Grape___healthy,exact,1809,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy738.jpg,healthy,Grape___healthy,exact,1814,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy741.jpg,healthy,Grape___healthy,exact,1817,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy743.jpg,healthy,Grape___healthy,exact,1819,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy746.jpg,healthy,Grape___healthy,exact,1822,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy752.jpg,healthy,Grape___healthy,exact,1827,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy753.jpg,healthy,Grape___healthy,exact,1828,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy782.jpg,healthy,Grape___healthy,exact,1857,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy785.jpg,healthy,Grape___healthy,exact,1860,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy788.jpg,healthy,Grape___healthy,exact,1863,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy804.jpg,healthy,Grape___healthy,exact,1879,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy805.jpg,healthy,Grape___healthy,exact,1880,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy811.jpg,healthy,Grape___healthy,exact,1886,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy812.jpg,healthy,Grape___healthy,exact,1887,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy817.jpg,healthy,Grape___healthy,exact,1892,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy830.jpg,healthy,Grape___healthy,exact,1905,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy837.jpg,healthy,Grape___healthy,exact,1912,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy852.jpg,healthy,Grape___healthy,exact,1927,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy862.jpg,healthy,Grape___healthy,exact,1937,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy866.jpg,healthy,Grape___healthy,exact,1941,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy867.jpg,healthy,Grape___healthy,exact,1942,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy868.jpg,healthy,Grape___healthy,exact,1943,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy873.jpg,healthy,Grape___healthy,exact,1948,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy885.jpg,healthy,Grape___healthy,exact,1960,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy887.jpg,healthy,Grape___healthy,exact,1962,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy895.jpg,healthy,Grape___healthy,exact,1970,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy896.jpg,healthy,Grape___healthy,exact,1971,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy919.jpg,healthy,Grape___healthy,exact,1994,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy930.jpg,healthy,Grape___healthy,exact,2005,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy936.jpg,healthy,Grape___healthy,exact,2011,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy942.jpg,healthy,Grape___healthy,exact,2017,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy948.jpg,healthy,Grape___healthy,exact,2023,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy949.jpg,healthy,Grape___healthy,exact,2024,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy951.jpg,healthy,Grape___healthy,exact,2026,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy954.jpg,healthy,Grape___healthy,exact,2029,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy965.jpg,healthy,Grape___healthy,exact,2040,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy980.jpg,healthy,Grape___healthy,exact,2055,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy986.jpg,healthy,Grape___healthy,exact,2061,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy989.jpg,healthy,Grape___healthy,exact,2064,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy990.jpg,healthy,Grape___healthy,exact,2065,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy992.jpg,healthy,Grape___healthy,exact,2067,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy998.jpg,healthy,Grape___healthy,exact,2073,grape_gvlid
+raw/grape_gvlid/DATASET/healthy/healthy999.jpg,healthy,Grape___healthy,exact,2074,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight001.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2075,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight002.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2075,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight003.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2076,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight004.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2076,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight005.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2077,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight006.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2077,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight013.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2081,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight014.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2081,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight019.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2084,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight020.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2084,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight029.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2089,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight030.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2089,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight033.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2091,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight034.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2091,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight043.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2095,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight045.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2096,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight046.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2096,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight048.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2097,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight051.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2099,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight052.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2099,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight055.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2101,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight056.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2101,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight061.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2104,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight062.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2104,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight065.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2106,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight066.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2106,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight081.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2114,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight082.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2114,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight089.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2118,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight091.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2119,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight093.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2120,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight094.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2120,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight099.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2123,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight100.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2123,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight101.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2124,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight102.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2124,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight103.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2125,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight104.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2125,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight107.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2127,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight108.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2127,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight110.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2128,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight129.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2137,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight130.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2137,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight131.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2138,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight132.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2138,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight133.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2139,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight134.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2139,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight153.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2148,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight154.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2148,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight164.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2153,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight167.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2155,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight168.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2155,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight171.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2157,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight172.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2157,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight175.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2159,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight176.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2159,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight177.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2160,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight178.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2160,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight181.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2162,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight182.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2162,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight203.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2173,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight204.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2173,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight207.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2175,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight208.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2175,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight211.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2177,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight217.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2180,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight218.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2180,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight219.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2181,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight220.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2181,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight238.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2190,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight243.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2193,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight244.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2193,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight248.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2195,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight257.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2200,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight258.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2200,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight265.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2204,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight266.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2204,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight270.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2206,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight271.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2207,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight272.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2207,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight273.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2208,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight279.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2211,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight280.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2211,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight281.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2212,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight282.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,2212,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight309.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,101,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight310.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,101,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight313.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,106,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight314.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,106,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight323.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,117,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight324.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,117,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight325.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,121,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight333.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,128,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight334.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,128,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight335.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,134,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight336.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,134,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight339.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,136,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight340.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,136,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight345.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,141,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight346.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,141,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight356.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,148,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight365.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,171,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight367.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,172,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight368.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,172,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight373.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,176,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight374.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,176,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight381.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,181,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight382.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,181,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight385.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,187,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight386.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,187,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight393.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,206,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight394.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,206,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight399.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,212,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight400.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,212,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight404.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,223,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight405.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,224,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight406.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,224,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight407.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,226,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight408.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,226,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight411.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,239,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight415.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,246,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight416.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,246,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight421.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,252,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight422.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,252,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight423.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,254,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight424.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,254,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight431.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,265,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight432.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,265,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight445.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,272,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight446.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,272,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight449.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,274,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight450.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,274,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight457.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,283,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight458.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,283,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight461.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,297,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight462.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,297,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight468.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,307,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight469.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,316,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight470.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,316,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight471.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,317,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight472.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,317,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight475.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,323,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight476.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,323,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight479.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,328,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight480.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,328,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight485.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,331,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight486.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,331,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight489.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,337,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight490.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,337,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight491.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,339,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight492.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,339,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight495.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,351,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight503.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,362,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight504.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,362,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight507.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,365,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight508.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,365,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight515.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,374,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight516.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,374,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight517.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,376,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight518.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,376,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight528.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,515,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight533.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,525,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight535.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,526,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight536.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,526,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight537.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,530,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight538.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,530,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight541.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,547,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight542.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,547,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight543.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,554,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight544.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,554,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight556.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,582,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight560.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,595,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight561.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,596,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight562.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,596,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight563.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,598,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight564.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,598,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight571.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,626,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight572.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,626,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight579.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,658,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight580.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,658,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight597.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,714,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight599.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,719,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight600.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,719,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight601.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,723,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight602.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,723,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight605.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,726,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight606.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,726,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight607.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,727,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight608.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,727,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight613.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,731,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight614.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,731,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight620.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,735,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight627.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,741,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight628.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,741,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight629.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,742,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight630.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,742,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight637.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,748,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight639.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,775,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight669.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,884,grape_gvlid
+raw/grape_gvlid/DATASET/leaf blight/leaf blight670.jpg,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,884,grape_gvlid

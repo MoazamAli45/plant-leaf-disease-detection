@@ -42,6 +42,8 @@ export default function ResearchPage() {
   const fieldRows = fieldTable(fa?.results);
   const p7 = RESEARCH.phase7 as { results: Row[]; fieldplant_split: { n_crops: number } } | null;
   const p7Rows = phase7Table(p7?.results);
+  const p8 = RESEARCH.phase8 as { results: Row[] } | null;
+  const p8Rows = phase8Table(p8?.results);
   const mnv1Deployed = DEPLOYED === "MobileNetV1";
 
   return (
@@ -200,7 +202,7 @@ export default function ResearchPage() {
             {FIELD_ADAPTED && (
               <p className="text-sm text-muted-foreground">
                 This app uses {DEPLOYED} fine-tuned on {FIELD_ADAPTED.n_field_train.toLocaleString()} field
-                photos{FIELD_ADAPTED.phase === 7 ? " (PlantDoc and FieldPlant, section 9)" : ""}
+                photos{FIELD_ADAPTED.phase === 7 ? " (PlantDoc and FieldPlant, section 9)" : FIELD_ADAPTED.phase === 8 ? " from five field datasets (section 10)" : ""}
                 {FIELD_ADAPTED.tta ? ", averaging four views of each photo" : ""}, chosen on field-val:{" "}
                 {pct(FIELD_ADAPTED.field_test.accuracy)} on {FIELD_ADAPTED.field_test.n} held-out
                 PlantDoc field photos and {pct(FIELD_ADAPTED.lab_test_leak_free.accuracy)} on{" "}
@@ -244,8 +246,66 @@ export default function ResearchPage() {
           <p className="text-muted-foreground">Pending.</p>
         )}
       </Section>
+
+      <Section title="10. Three more field sources, and three independent tests">
+        {p8Rows.length ? (
+          <>
+            <p>
+              Three more field datasets (grape, maize and potato, all CC BY 4.0) were added to
+              training, and two regularisers were tried. Three sources were kept for testing
+              only: CD&amp;S (corn, USA), tomato leaves from Bangladesh and potato leaves from
+              Indonesia. A fourth dataset was dropped because hundreds of its &quot;field&quot;
+              photos were copies of PlantDoc images. All numbers average four views per photo;
+              mean ± standard deviation over three runs; the method was chosen on validation
+              photos only.
+            </p>
+            <SimpleTable
+              head={["Training", "Selection, val (%)", "PlantDoc test (%)", "Grape test, balanced (%)", "CD&S (%)", "Potato, Indonesia (%)", "Tomato, Bangladesh (%)", "Lab check (%)"]}
+              rows={p8Rows}
+            />
+            <p className="text-sm text-muted-foreground">
+              The model in this app is the best run of the label smoothing and MixUp/CutMix
+              method. It is much better on the new sources it was trained on, a little better
+              on PlantDoc, and it says &quot;not sure&quot; more often when it is likely wrong.
+              On the tomato leaves from Bangladesh, photographed on paper with a phone, every
+              model is right only about 5% of the time: photos from a new source can still fail
+              badly. Protocol and full results:{" "}
+              <a className="underline" href={`${REPO}/docs/field3.md`}>Phase 8 write-up</a>.
+            </p>
+          </>
+        ) : (
+          <p className="text-muted-foreground">Pending.</p>
+        )}
+      </Section>
     </div>
   );
+}
+
+const P8_METHODS: Record<string, string> = {
+  R: "PlantDoc + FieldPlant (previous app model's method)",
+  D: "+ grape, maize and potato field photos",
+  DT: "+ new photos, label smoothing and MixUp/CutMix",
+  DB: "+ new photos, lab leaves on field backgrounds",
+  DTB: "+ new photos, both extras",
+};
+
+function phase8Table(rows: Row[] | undefined): string[][] {
+  if (!rows) return [];
+  const ms = (r: Row, k: string) => `${Number(r[`${k}_mean`]).toFixed(1)} ± ${Number(r[`${k}_std`]).toFixed(1)}`;
+  const order = ["R", "D", "DT", "DB", "DTB"];
+  return rows
+    .filter((r) => r.tta === "True")
+    .sort((a, b) => order.indexOf(a.method) - order.indexOf(b.method))
+    .map((r) => [
+      P8_METHODS[r.method] ?? r.method,
+      ms(r, "selection"),
+      ms(r, "pd_test_acc"),
+      ms(r, "grape_gvlid_test_bal"),
+      ms(r, "cds_acc"),
+      ms(r, "potato_id_acc"),
+      ms(r, "tomato_bd_acc"),
+      ms(r, "lab_check_acc"),
+    ]);
 }
 
 const P7_DATA: Record<string, string> = {

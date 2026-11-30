@@ -429,10 +429,53 @@ def per_class(a: argparse.Namespace) -> None:
     print("\n".join(lines))
 
 
+def confidence(a: argparse.Namespace) -> None:
+    """How often the app's verdicts are right: accuracy (TTA) within the confidence bands the
+    app uses (web/src/lib/verdict.ts: >= 0.7 "confident", 0.4-0.7 "uncertain", < 0.4 "not
+    sure"), for the Phase 6 app model and the deployed model, on validation and on test.
+    Writes ``confidence_bands.{csv,md}``."""
+    out = Path("../docs/figures/phase7")
+    runs = {
+        "Phase 6 app model": a.results / "p7_ref_p6deployed" / "seed0",
+        "deployed": Path(json.loads((out / "deployed.json").read_text())["run"]),
+    }
+    groups = {"validation": ("pd_val", "fp_val"), "test": ("pd_test", "fp_test", "cds")}
+    bands = [("confident", 0.7, 1.01), ("uncertain", 0.4, 0.7), ("not sure", 0.0, 0.4)]
+    rows = []
+    for model, run in runs.items():
+        for split, files in groups.items():
+            d = [np.load(run / f"probs_{f}_tta.npz") for f in files]
+            p = np.concatenate([x["probs"] for x in d])
+            y = np.concatenate([x["y"] for x in d])
+            conf, ok = p.max(1), p.argmax(1) == y
+            for band, lo, hi in bands:
+                m = (conf >= lo) & (conf < hi)
+                rows.append(
+                    {
+                        "model": model,
+                        "split": split,
+                        "sets": "+".join(files),
+                        "band": band,
+                        "share_pct": float(m.mean() * 100),
+                        "accuracy_pct": float(ok[m].mean() * 100) if m.any() else float("nan"),
+                        "n": int(m.sum()),
+                    }
+                )
+    df = pd.DataFrame(rows)
+    df.to_csv(out / "confidence_bands.csv", index=False, float_format="%.1f")
+    lines = ["| Model | Split | Band | Share of photos (%) | Right (%) |", "|---|---|---|---|---|"]
+    lines += [
+        f"| {r.model} | {r.split} | {r.band} | {r.share_pct:.1f} | {r.accuracy_pct:.1f} |"
+        for r in df.itertuples()
+    ]
+    (out / "confidence_bands.md").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
 def main(argv: list[str] | None = None) -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
-    for name in ("run", "reference", "report", "add-cds", "diagnose", "per-class"):
+    for name in ("run", "reference", "report", "add-cds", "diagnose", "per-class", "confidence"):
         s = sub.add_parser(name)
         s.add_argument("--models", type=Path, default=Path("models"))
         s.add_argument("--results", type=Path, default=Path("results"))
@@ -451,6 +494,7 @@ def main(argv: list[str] | None = None) -> None:
         "add-cds": add_cds,
         "diagnose": diagnose,
         "per-class": per_class,
+        "confidence": confidence,
     }
     cmds[a.cmd](a)
 

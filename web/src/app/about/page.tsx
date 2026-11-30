@@ -41,12 +41,12 @@ export default function AboutPage() {
           </li>
           <li>
             {FIELD_ADAPTED
-              ? `It was trained on lab photos of single leaves on plain backgrounds, then fine-tuned on ${FIELD_ADAPTED.n_field_train.toLocaleString()} labelled field photos from ${FIELD_ADAPTED.phase === 7 ? "PlantDoc and FieldPlant" : "PlantDoc"}.`
+              ? `It was trained on lab photos of single leaves on plain backgrounds, then fine-tuned on ${FIELD_ADAPTED.n_field_train.toLocaleString()} labelled field photos from ${FIELD_ADAPTED.phase === 8 ? "five field datasets" : FIELD_ADAPTED.phase === 7 ? "PlantDoc and FieldPlant" : "PlantDoc"}.`
               : "It was trained on lab photos of single leaves on plain backgrounds."}
           </li>
           <li>
             {FIELD_ADAPTED
-              ? `On held-out field photos it was right ${Math.round(FIELD_ADAPTED.field_test.accuracy * 100)}% of the time, so it is still often wrong (see Research).`
+              ? `On held-out field photos it was right ${Math.round(FIELD_ADAPTED.field_test.accuracy * 100)}% of the time, so it is still often wrong${FIELD_ADAPTED.other_field_tests?.tomato_bd ? `; on photos from sources it never saw it can be far worse (${Math.round(FIELD_ADAPTED.other_field_tests.tomato_bd.accuracy * 100)}% on one set of tomato leaves)` : ""} (see Research).`
               : "On real field photos it is wrong most of the time (see Research)."}{" "}
             Use it to learn and to decide what to look up, not to decide treatment.
           </li>

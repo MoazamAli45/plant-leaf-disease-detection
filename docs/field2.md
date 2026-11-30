@@ -174,6 +174,14 @@ batch-normalisation biases with shape [1, 1, 1, C], which the WebAssembly backen
   most of the remaining errors call it *Northern Leaf Blight* (246 of 523 photos). This
   confusion between the two corn diseases is the main error on CD&S.
 
+**Confidence bands** (`figures/phase7/confidence_bands.md`; PlantDoc-val + FieldPlant-val,
+TTA). The app says "confident" at a top probability of at least 0.7, "uncertain" from 0.4 and
+"not sure" below. For the deployed model these bands cover 67%, 23% and 10% of validation
+photos and are right 87%, 51% and 28% of the time (Phase 6 app model: 42%, 35% and 23% of
+photos; 80%, 52% and 23% right). The bands separate right from wrong answers well, so the
+thresholds were kept. On the test sets (PlantDoc, FieldPlant and CD&S) they are right 83%, 49%
+and 24% of the time.
+
 ### 6.4 Overfitting checks
 
 | Model, method | Best epoch | PlantDoc train − val (pp) | FieldPlant train − val, balanced (pp) |

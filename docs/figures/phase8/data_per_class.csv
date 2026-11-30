@@ -1,0 +1,18 @@
+source,label,test,train,val,test_only
+grape_gvlid,Grape___Black_rot,287.0,401.0,120.0,0.0
+grape_gvlid,Grape___Esca_(Black_Measles),314.0,459.0,115.0,0.0
+grape_gvlid,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),230.0,324.0,118.0,0.0
+grape_gvlid,Grape___healthy,388.0,555.0,166.0,0.0
+maize_mld,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,191.0,278.0,83.0,0.0
+maize_mld,Corn_(maize)___healthy,148.0,214.0,62.0,0.0
+potato_et,Potato___Late_blight,16.0,32.0,8.0,0.0
+potato_et,Potato___healthy,126.0,181.0,52.0,0.0
+tomato_bd,Tomato___Bacterial_spot,0.0,0.0,0.0,368.0
+tomato_bd,Tomato___Early_blight,0.0,0.0,0.0,201.0
+tomato_bd,Tomato___Late_blight,0.0,0.0,0.0,165.0
+tomato_bd,Tomato___Leaf_Mold,0.0,0.0,0.0,62.0
+tomato_bd,Tomato___Spider_mites Two-spotted_spider_mite,0.0,0.0,0.0,291.0
+tomato_bd,Tomato___Tomato_Yellow_Leaf_Curl_Virus,0.0,0.0,0.0,389.0
+tomato_bd,Tomato___healthy,0.0,0.0,0.0,100.0
+potato_id,Potato___Late_blight,0.0,0.0,0.0,347.0
+potato_id,Potato___healthy,0.0,0.0,0.0,201.0

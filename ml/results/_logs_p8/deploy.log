@@ -1,0 +1,112 @@
+conv biases reshaped to rank 1: 24
+service worker cache version: leafdx-eecdfb94e96f
+{
+ "generated_at": "2026-11-30T22:16:37+00:00",
+ "run": "results/p8_DT/seed0",
+ "phase": 8,
+ "phase7_method": "DT",
+ "base_model": "p3_efficientnet_b0",
+ "label": "EfficientNetB0",
+ "method": "fine-tuned on labelled field photos from PlantDoc, FieldPlant, GVLiD (grape), MLD (maize) and an Ethiopian potato set (at most 100 per class per new source), with label smoothing and MixUp/CutMix, with lab replay, test-time augmentation (4 views)",
+ "tta": true,
+ "k_per_class": "all",
+ "seed": 0,
+ "n_field_train": 2400,
+ "n_lab_replay": 1900,
+ "lr": 3e-05,
+ "best_epoch": 30,
+ "lab_test_leak_free": {
+  "n": 11599,
+  "accuracy": 0.9897404948702474,
+  "macro_f1": 0.9786072399463916,
+  "ece": 0.13721120324175629
+ },
+ "field_test": {
+  "n": 898,
+  "accuracy": 0.6247216035634744,
+  "macro_f1": 0.5811541200911431,
+  "crop_accuracy": 0.7939866369710468,
+  "ece": 0.09189197774520165
+ },
+ "single_view": {
+  "lab_test_leak_free_accuracy": 0.9867229933614967,
+  "field_test_accuracy": 0.5957683741648107,
+  "field_test_macro_f1": 0.5524468439848438,
+  "field_test_ece": 0.06630570733533936
+ },
+ "other_field_tests": {
+  "fieldplant_test": {
+   "n": 812,
+   "accuracy": 0.853448275862069,
+   "top3_accuracy": 0.9913793103448276,
+   "macro_f1": 0.7786883524195795,
+   "ece": 0.07527469895009335,
+   "balanced_accuracy": 0.7982259746179549,
+   "same_crop": 0.9987684729064039
+  },
+  "grape_gvlid_test": {
+   "n": 800,
+   "accuracy": 0.8075,
+   "top3_accuracy": 0.99625,
+   "macro_f1": 0.8085043542534964,
+   "ece": 0.10940089676529172,
+   "balanced_accuracy": 0.8075000000000001,
+   "same_crop": 0.99875
+  },
+  "maize_mld_test": {
+   "n": 339,
+   "accuracy": 0.9882005899705014,
+   "top3_accuracy": 0.9970501474926253,
+   "macro_f1": 0.988042328042328,
+   "ece": 0.1411179645223252,
+   "balanced_accuracy": 0.9895287958115183,
+   "same_crop": 1.0
+  },
+  "potato_et_test": {
+   "n": 142,
+   "accuracy": 1.0,
+   "top3_accuracy": 1.0,
+   "macro_f1": 1.0,
+   "ece": 0.15073091715154513,
+   "balanced_accuracy": 1.0,
+   "same_crop": 1.0
+  },
+  "cds": {
+   "n": 1020,
+   "accuracy": 0.6470588235294118,
+   "top3_accuracy": 0.9872549019607844,
+   "macro_f1": 0.6217306514249745,
+   "ece": 0.08699416116464372,
+   "balanced_accuracy": 0.6557817266890059,
+   "same_crop": 0.9990196078431373
+  },
+  "tomato_bd": {
+   "n": 1576,
+   "accuracy": 0.05266497461928934,
+   "top3_accuracy": 0.14911167512690354,
+   "macro_f1": 0.09923461447976929,
+   "ece": 0.23376887398039173,
+   "balanced_accuracy": 0.1557212679793325,
+   "same_crop": 0.800761421319797
+  },
+  "potato_id": {
+   "n": 548,
+   "accuracy": 0.29927007299270075,
+   "top3_accuracy": 0.5602189781021898,
+   "macro_f1": 0.4754592330003223,
+   "ece": 0.034576209629104085,
+   "balanced_accuracy": 0.32318235909788234,
+   "same_crop": 0.3448905109489051
+  },
+  "selection_val": 0.7475915968578419
+ },
+ "before_fine_tuning": {
+  "model": "p3_efficientnet_b0, seed 42 (Phase 3)",
+  "lab_test_leak_free_accuracy": 0.9919820674196052,
+  "field_test_accuracy": 0.19265033407572382,
+  "field_test_ece": 0.5910399922217452
+ },
+ "tfjs_fp16_mb": 8.4,
+ "check_max_prob_diff_vs_run": 0.0
+}
+EXIT 0

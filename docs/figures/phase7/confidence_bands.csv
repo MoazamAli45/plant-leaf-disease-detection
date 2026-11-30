@@ -1,0 +1,13 @@
+model,split,sets,band,share_pct,accuracy_pct,n
+Phase 6 app model,validation,pd_val+fp_val,confident,42.1,79.5,307
+Phase 6 app model,validation,pd_val+fp_val,uncertain,35.3,51.9,258
+Phase 6 app model,validation,pd_val+fp_val,not sure,22.6,23.0,165
+Phase 6 app model,test,pd_test+fp_test+cds,confident,52.3,70.8,1427
+Phase 6 app model,test,pd_test+fp_test+cds,uncertain,30.7,44.8,839
+Phase 6 app model,test,pd_test+fp_test+cds,not sure,17.0,25.6,464
+deployed,validation,pd_val+fp_val,confident,66.8,87.3,488
+deployed,validation,pd_val+fp_val,uncertain,23.4,50.9,171
+deployed,validation,pd_val+fp_val,not sure,9.7,28.2,71
+deployed,test,pd_test+fp_test+cds,confident,70.1,83.0,1915
+deployed,test,pd_test+fp_test+cds,uncertain,24.9,49.0,679
+deployed,test,pd_test+fp_test+cds,not sure,5.0,23.5,136

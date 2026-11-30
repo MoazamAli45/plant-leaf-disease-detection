@@ -1,0 +1,28 @@
+source,source_class,plantvillage_class,match,rationale
+maize_mld,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,Gray leaf spot (Cercospora zeae-maydis); the dataset calls it Gray Spot.
+maize_mld,Healthy,Corn_(maize)___healthy,exact,Same crop; healthy.
+maize_mld,Leaf_Blight,-,excluded,"In Bangladesh maize leaf blight may be Southern (Bipolaris maydis) rather than Northern leaf blight, the model's class; not used to avoid wrong labels."
+maize_mld,Fall_Armyworm,-,excluded,An insect pest; no class in the model.
+potato_et,Healthy,Potato___healthy,exact,Same crop; healthy.
+potato_et,Late Blight,Potato___Late_blight,exact,Same disease (Phytophthora infestans).
+tomato_bd,Bacterial Spot,Tomato___Bacterial_spot,exact,Same disease.
+tomato_bd,Early Blight,Tomato___Early_blight,exact,Same disease.
+tomato_bd,Healthy,Tomato___healthy,exact,Same crop; healthy.
+tomato_bd,Late Blight,Tomato___Late_blight,exact,Same disease.
+tomato_bd,Leaf Mold,Tomato___Leaf_Mold,exact,Same disease.
+tomato_bd,Spider Mites,Tomato___Spider_mites Two-spotted_spider_mite,exact,Same pest damage; the model's class names the two-spotted spider mite.
+tomato_bd,Tomato Leaf Curl Virus,Tomato___Tomato_Yellow_Leaf_Curl_Virus,approximate,"Leaf curl viruses in South Asia are begomoviruses like TYLCV with the same symptoms (as FieldPlant's ""yellow virus"" in Phase 7)."
+tomato_bd,Cercospora leaf mold,-,excluded,Ambiguous between Leaf Mold and other leaf spots.
+tomato_bd,Insect Damage,-,excluded,No class in the model.
+tomato_bd,Leaf Miner,-,excluded,No class in the model.
+potato_id,Healthy,Potato___healthy,exact,Same crop; healthy.
+potato_id,Phytopthora,Potato___Late_blight,exact,Late blight is caused by Phytophthora infestans.
+potato_id,Fungi,-,excluded,"Several fungal diseases (not only early blight); no single class."
+potato_id,Bacteria,-,excluded,No class in the model.
+potato_id,Nematode,-,excluded,No class in the model.
+potato_id,Pest,-,excluded,No class in the model.
+potato_id,Virus,-,excluded,No class in the model.
+grape_gvlid,Black rot,Grape___Black_rot,exact,Same disease.
+grape_gvlid,esca,Grape___Esca_(Black_Measles),exact,Same disease.
+grape_gvlid,healthy,Grape___healthy,exact,Same crop; healthy.
+grape_gvlid,leaf blight,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),exact,Grape leaf blight is the model's Isariopsis leaf spot class.

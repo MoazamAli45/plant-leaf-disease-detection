@@ -1,0 +1,35 @@
+{
+ "model_dir": "web/public/model",
+ "node": "v20.20.2",
+ "tfjs": "4.22.0",
+ "keras_accuracy": {
+  "test": 1,
+  "plantdoc": 0.5
+ },
+ "results": [
+  {
+   "backend": "wasm",
+   "images": 100,
+   "agreement_with_keras": 1,
+   "max_abs_prob_diff": 0.006365269422531128,
+   "accuracy_test": 1,
+   "accuracy_plantdoc": 0.5,
+   "n_test": 76,
+   "n_plantdoc": 24,
+   "latency_ms_median": 28.525416999999834,
+   "latency_ms_p90": 29.026583999999275
+  },
+  {
+   "backend": "cpu",
+   "images": 100,
+   "agreement_with_keras": 1,
+   "max_abs_prob_diff": 0.006360292434692383,
+   "accuracy_test": 1,
+   "accuracy_plantdoc": 0.5,
+   "n_test": 76,
+   "n_plantdoc": 24,
+   "latency_ms_median": 3211.435832999996,
+   "latency_ms_p90": 3798.898540999973
+  }
+ ]
+}

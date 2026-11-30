@@ -9,15 +9,15 @@ Every number below is copied from the generated tables cited next to it.
 | | |
 |---|---|
 | Developer | Syed Moazam Ali (reproduction and extension of the paper by Ali Usman and Syed Moazam Ali, [`paper.pdf`](paper.pdf)) |
-| Date | November 2026, version 0.3.0 (0.2.0: MobileNetV1 fine-tuned on PlantDoc, Phase 6; 0.1.0: MobileNetV1 before field fine-tuning, Phase 3) |
+| Date | November 2026, version 0.4.0 (0.3.0: EfficientNetB0 fine-tuned on PlantDoc and FieldPlant, Phase 7; 0.2.0: MobileNetV1 fine-tuned on PlantDoc, Phase 6; 0.1.0: MobileNetV1 before field fine-tuning, Phase 3) |
 | Architecture | EfficientNetB0 (Tan and Le, 2019), ImageNet-pretrained, fine-tuned end to end; head: global average pooling, dropout 0.2, dense 38 softmax. 4.10 M parameters |
 | Input | RGB image resized to 224 × 224 (bilinear), values 0–255. EfficientNet preprocessing is inside the model |
 | Output | probabilities over 38 classes (14 crops; diseases and healthy), order in `web/src/data/classes.json` |
 | Training, stage 1 (lab) | Adam 1e-4, batch 32, up to 20 epochs, early stopping on validation loss (patience 5), mixed float16, augmentation as model layers (rotation 30°, shift, shear, zoom 0.2, brightness ±20%, flips). Config: `ml/configs/phase3/efficientnet_b0.yaml`; seed 42 of three (`ml/results/p3_efficientnet_b0/seed42/`) |
-| Training, stage 2 (field) | fine-tuned on 1,668 field images (all 1,278 PlantDoc field-train photos and 390 FieldPlant leaf crops, at most 100 per class) plus 1,900 lab photos (50 per class) to limit forgetting; Adam 3e-5, batch 32, up to 30 epochs, early stopping on the pooled PlantDoc-val + FieldPlant-val loss (patience 5; best epoch 15), batch normalisation frozen, random crop / flip / colour augmentation. Protocol: [`field2.md`](field2.md); run `ml/results/p7_PF-long_p3_efficientnet_b0/seed1/` |
+| Training, stage 2 (field) | fine-tuned on 2,400 field images (all 1,278 PlantDoc field-train photos, and at most 100 per class from FieldPlant (390), GVLiD grape (400), MLD maize (200) and an Ethiopian potato set (132)) plus 1,900 lab photos (50 per class) to limit forgetting; Adam 3e-5, batch 32, up to 30 epochs, early stopping on the pooled loss of all five validation sets (patience 5; best epoch 30), batch normalisation frozen, random crop / flip / colour augmentation, label smoothing 0.1 and MixUp or CutMix on every batch. Protocol: [`field3.md`](field3.md); run `ml/results/p8_DT/seed0/` |
 | Inference | the probabilities are averaged over 4 views: the photo, its mirror image, an 87.5% centre crop and its mirror image (test-time augmentation), in the browser as in the evaluation |
 | Formats | Keras (`inference.keras`, float32) for the API; TensorFlow.js graph model with float16 weights (8.4 MB) for the browser |
-| Licence | the weights are trained on PlantVillage-derived images (CC BY-SA 3.0), PlantDoc (CC BY 4.0) and FieldPlant (CC BY 4.0); whether weights count as an adaptation under ShareAlike is legally unsettled ([dataset card §1](dataset_card.md#1-datasets-used)). We attribute the datasets. The code licence is stated in the root `README.md` |
+| Licence | the weights are trained on PlantVillage-derived images (CC BY-SA 3.0), PlantDoc, FieldPlant, GVLiD, MLD and the Ethiopian potato set (all CC BY 4.0); whether weights count as an adaptation under ShareAlike is legally unsettled ([dataset card §1](dataset_card.md#1-datasets-used)). We attribute the datasets. The code licence is stated in the root `README.md` |
 | Citation | see the [report](report.md#references); BibTeX in [`references.bib`](references.bib) |
 
 ## Intended use
@@ -36,54 +36,61 @@ Every number below is copied from the generated tables cited next to it.
   PlantVillage: lab photos of single leaves on uniform backgrounds. Trained on the grouped
   split v1 (61,485 train / 13,185 validation images), in which augmented copies and photos of
   the same leaf are kept on the same side.
-- **Field:** PlantDoc, split once into field-train (1,278), field-val (381) and field-test (898)
-  with near-duplicate copies kept together (`ml/manifests/field_split/`); and FieldPlant leaf
-  crops from plantation photos in Cameroon (seven classes), split by photo into train (1,159),
-  val (349) and test (812) (`ml/manifests/fieldplant/`). Only the train parts are used for
-  training (FieldPlant capped at 100 crops per class); the val parts chose the method, seed and
-  epoch.
-- **Never used for training or any choice:** CD&S, 1,020 field photos of two corn diseases from
-  the United States, used as an independent test.
+- **Field:** five labelled field sources, each split once into train/val/test with
+  near-duplicate photos kept together: PlantDoc (web photos, 28 classes), FieldPlant
+  (plantations in Cameroon, 7 classes), GVLiD (grape, 4 classes), MLD (maize from Bangladesh,
+  Gray leaf spot and healthy) and a potato set from Ethiopia (late blight and healthy). Only
+  the train parts are used for training (new sources capped at 100 photos per class); the val
+  parts chose the method, seed and epoch. Training photos that nearly duplicate any evaluation
+  photo were removed ([`field3.md`](field3.md) §2).
+- **Never used for training or any choice:** CD&S (1,020 corn photos, USA), tomato leaves
+  from Bangladesh (1,576 photos, 7 classes) and potato leaves from Indonesia (548 photos), used
+  as independent tests.
 
 See the [dataset card](dataset_card.md).
 
 ## Evaluation
 
-### Deployed model (version 0.3.0)
+### Deployed model (version 0.4.0)
 
-From `figures/phase7/deployed.json`, with the 4-view test-time augmentation the app uses
-(95% bootstrap intervals from `figures/phase7/diagnostics.csv`):
+From `figures/phase8/deployed.json`, with the 4-view test-time augmentation the app uses (95%
+bootstrap intervals from `figures/phase8/diagnostics.csv`). Previous app model = version 0.3.0.
 
-| Test set | EfficientNetB0 before field fine-tuning | Previous app model (0.2.0) | **Deployed** |
+| Test set | Previous app model | **Deployed** | Top-3 |
 |---|---|---|---|
-| Field: PlantDoc field-test (898 images, 28 classes) | 19.38% | 54.34% | **60.80%** (57.6–64.1) |
-| Field: FieldPlant test (812 crops, 7 classes) | 20.81% | 50.00% | **86.58%** (84.2–88.9) |
-| Field: FieldPlant test, balanced accuracy | 22.64% | 24.85% | **77.32%** |
-| Field, independent source: CD&S (1,020 corn photos) | 48.63% | 60.00% | **69.22%** (66.7–72.2) |
-| Lab, leak-free test (11,599 images) | 99.20% (one view) | 97.78% | **99.03%** (ECE 0.46%) |
+| PlantDoc field-test (898 photos, 28 classes) | 60.8% | **62.5%** (59.2–65.9) | |
+| FieldPlant test (812) | 86.6% | 85.3% (82.6–87.7) | 99.1% |
+| Grape, GVLiD test (800) | 33.9% | **80.8%** (78.0–83.2) | 99.6% |
+| Maize, MLD test (339) | 44.5% | **98.8%** | 99.7% |
+| Potato, Ethiopia test (142) | 39.4% | **100%** | 100% |
+| *Independent:* CD&S corn (1,020) | 69.2% | 64.7% (62.0–67.6) | 98.7% |
+| *Independent:* potato, Indonesia (548) | 20.3% | **29.9%** (25.9–33.8) | 56.0% |
+| *Independent:* tomato, Bangladesh (1,576) | 6.2% | 5.3% (4.2–6.4) | 14.9% |
+| Lab, leak-free test (11,599) | 99.03% | 98.97% | |
 
-PlantDoc field-test macro-F1 57.34%, crop accuracy 77.73%, ECE 8.56%. Over three fine-tuning
-seeds the method scores 59.91 ± 1.10% on PlantDoc field-test, 74.17 ± 2.73% balanced on
-FieldPlant test and 68.69 ± 2.59% on CD&S. The deployed seed was the best of three on
-validation, so the means are the better estimate.
+Over three fine-tuning seeds the method scores 62.36 ± 0.19% on PlantDoc field-test, 66.0 ±
+1.1% on CD&S, 32.0 ± 1.8% on the Indonesian potato photos and 6.0 ± 1.8% on the Bangladeshi
+tomato photos. PlantDoc field-test macro-F1 58.1%, crop accuracy 79.4%, ECE 9.2%.
 
-Per class (`figures/phase7/per_class_deployed.md`): against the previous app model, 17 of 28
-PlantDoc classes improve and 9 get worse (largest losses *Tomato: Septoria leaf spot*,
-*Tomato: Leaf Mold*, *Squash: Powdery mildew*); all 7 FieldPlant classes improve. On CD&S,
-*Corn: Gray leaf spot* is still often called *Northern Leaf Blight* (41% right).
+**The independent tomato result is the most important warning.** Those photos are detached
+leaves on white paper taken with a phone: no field clutter, yet the model is right on 5%,
+mostly calling them *Septoria leaf spot*, *Leaf Mold* or *Late blight*. It names the crop
+correctly for 80%. A different camera, light and background can be enough to break it.
 
-**Overfitting check** ([field2.md §6.4](field2.md#64-overfitting-checks)): the model is right
-on about 80% of its own (unaugmented) PlantDoc training photos and about 55% of PlantDoc
-validation photos. The gap is the same with and without the extra data and longer training,
-test accuracy is not below validation accuracy, and early stopping on validation loss chose
-the epoch.
+**Overfitting check** ([field3.md §6.4](field3.md#64-overfitting-checks)): the train–validation
+gap on PlantDoc is 23.8 pp (previous model 24.7 pp); on the new sources it is 1–2 pp. Two of
+three seeds were still improving at the 30-epoch limit.
 
 The TF.js float16 model agrees with Keras on the top class for all 100 verification images
-(76 lab, 24 PlantDoc field-test; largest probability difference 0.007), on the WebAssembly and
-CPU backends; the app's test-time augmentation agrees with the Python evaluation on all 100
-(largest difference 0.004); in-browser Grad-CAM matches TensorFlow's gradient Grad-CAM with a
-median correlation of 0.999997 (`figures/phase7/tfjs_verify*.json`). One view takes 28 ms
-(median) with WebAssembly in Node.
+(WebAssembly and CPU; largest probability difference 0.006), the app's test-time augmentation
+agrees with Python on all 100, and in-browser Grad-CAM matches TensorFlow's with a median
+correlation of 0.999998 (`figures/phase8/tfjs_verify*.json`).
+
+Per class (`figures/phase8/per_class_deployed.md`): every class of the new in-source tests
+improves; on PlantDoc 12 classes improve, 9 get worse and 7 are unchanged.
+
+Version 0.3.0 (EfficientNetB0 fine-tuned on PlantDoc and FieldPlant) is described in
+[`field2.md`](field2.md) §6.
 
 ### Earlier versions: MobileNetV1
 
@@ -110,21 +117,22 @@ TF.js float16 model agrees with Keras on all of 100 verification images
 
 ## Known limitations and risks
 
-- **Field accuracy is moderate (61% on PlantDoc field-test).** About 4 in 10 field photos get
-  the wrong disease, although the crop is right for 78%. Before field fine-tuning it was 16–19%.
-- **Field results are mostly in-source.** PlantDoc and FieldPlant are each tested on photos
-  from the same source as their training photos. The independent test (CD&S, 69%) covers only
-  two corn diseases. Photos from other phones, regions or seasons may score lower.
-- **Train–validation gap.** The model fits its training photos better than new ones (about
-  25 pp on PlantDoc); more labelled field photos would help most.
-- **Verdict thresholds** ("not sure", "uncertain") were set from MobileNetV1's lab results
-  (Phase 3) and have not been re-tuned for this model.
+- **Field accuracy depends strongly on the source.** 62% on PlantDoc field-test, 81–100% on
+  held-out photos of the sources it was trained on, but 65% on independent corn photos, 30% on
+  independent potato photos and 5% on independent tomato photos. A new user's photos may be
+  anywhere in this range.
+- **Field results are mostly in-source.** Only three independent sources, covering corn,
+  potato and tomato, were tested; the other 11 crops have no independent field test.
+- **Train–validation gap.** The model fits its PlantDoc training photos better than new ones
+  (about 24 pp); more labelled field photos from more sources would help most.
+- **Confident answers can still be wrong.** The verdict thresholds (0.4 and 0.7) were checked
+  again for this model (`figures/phase8/confidence_bands.md`): on field validation photos
+  "confident" answers (58% of photos) are right 95% of the time, "uncertain" 79% and "not sure"
+  33%; on the pooled test sets the model says "not sure" for 35% of photos and its confident
+  answers are right 91%. The thresholds were kept.
 - **Look-alike diseases.** Diseases with similar lesions on the same crop (blights and leaf
   spots of tomato and potato; corn Gray leaf spot vs Northern Leaf Blight, which is the main
   error on the independent CD&S photos) are often confused.
-- **Confidence on field photos.** Calibration error fell from 60% to 7% after field
-  fine-tuning, so confidence is now informative on average, but individual confident answers
-  can still be wrong.
 - **Residual leakage** in split v1 affects per-class scores for *Raspberry healthy*, *Peach
   healthy*, *Apple cedar apple rust*, *Tomato mosaic virus* and *Potato healthy*
   ([experiments §2](experiments.md#2-a-correction-to-the-clean-split)).
@@ -132,14 +140,15 @@ TF.js float16 model agrees with Keras on all of 100 verification images
   green or brown non-leaf objects pass it.
 - **Coverage.** 14 crops only, and PlantDoc covers only 28 of the 38 classes, so field
   performance on the other 10 is unknown, and those 10 classes saw no field photos in training.
-  FieldPlant adds field photos for seven classes (four corn, three tomato).
+  FieldPlant, GVLiD, MLD and the Ethiopian potato set add field photos for 13 classes of
+  corn, tomato, grape and potato.
 
 ## How the app mitigates these risks
 
 - Verdicts: "not a leaf" (under 12% plant-coloured pixels), "not sure" (top probability under
   0.4), "uncertain" (under 0.7), otherwise the top class. The top three classes are always
   shown.
-- Every result states the measured field accuracy (61% on PlantDoc field-test) and that the app is not agronomic
+- Every result states the measured field accuracy (62% on PlantDoc field-test) and that the app is not agronomic
   advice.
 - Photos are classified, and Grad-CAM heat maps computed, in the browser; they are never
   uploaded. (The separate API in `api/`, not used by the app, processes images in memory and

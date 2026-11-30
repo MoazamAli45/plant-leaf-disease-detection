@@ -34,10 +34,14 @@ reduces the field calibration error from 60% to 7%. Methods that use no field la
 2–4 pp. Adding 390 labelled leaf crops from a second field dataset, FieldPlant [17], and
 moving to EfficientNetB0 raises the mean over three seeds to 59.9% on PlantDoc field-test and
 85.4% on FieldPlant test, and to 68.7% on 1,020 corn photos from an independent source never
-used for training or selection (CD&S [18]), against 60.0% for the MobileNetV1 model. We deploy
-the chosen EfficientNetB0 (60.8% PlantDoc field-test, 99.0% leak-free lab test, 8.4 MB) in an
-offline progressive web app that classifies in the browser and states the measured field
-accuracy on every result.
+used for training or selection (CD&S [18]), against 60.0% for the MobileNetV1 model. Three
+more field datasets [19–21] with label smoothing and MixUp/CutMix raise PlantDoc field-test to
+62.4% and held-out photos of the new sources to 81–100%, and double accuracy on independent
+potato photos (15% → 32%) [22]; yet on independent tomato leaves photographed on paper [23]
+every model is right only about 5% of the time, so accuracy on a new source cannot be taken
+for granted. We deploy the chosen EfficientNetB0 (62.5% PlantDoc field-test, 99.0% leak-free
+lab test, 8.4 MB) in an offline progressive web app that classifies in the browser and states
+the measured field accuracy on every result.
 
 ## 1. Introduction
 
@@ -415,17 +419,47 @@ accuracy, so the selection itself did not overfit. The deployed seed (best on va
 scores 60.8% on PlantDoc field-test (95% CI 57.6–64.1), 86.6% on FieldPlant test, 69.2% on
 CD&S (66.7–72.2) and 99.03% on all 11,599 leak-free lab test images.
 
+### 5.9 Three more field sources and three independent tests (Phase 8)
+
+Protocol, data checks and all results: [`field3.md`](field3.md); tables in
+`docs/figures/phase8/`. Three CC BY 4.0 datasets were added to training: GVLiD grape [19],
+MLD maize [20] and an Ethiopian potato set [21], each split by near-duplicate group into
+train/val/test and capped at 100 training photos per class. A fourth candidate was dropped
+before training because 320 of its 830 "field" photos were near-duplicates of PlantDoc
+images (311 with identical perceptual hashes).
+Tomato leaves from Bangladesh [23], potato leaves from Indonesia [22] and CD&S were used only
+as tests. Starting from the Phase 3 EfficientNetB0 with the Phase 7 recipe, three methods were
+compared (three seeds each): the new data alone (D), plus label smoothing 0.1 and MixUp/CutMix
+(DT), and plus lab leaves pasted onto leaf-free crops of FieldPlant photos (DB).
+
+| Method (TTA, 3 seeds) | Selection (val) | PlantDoc test | Grape, bal. | CD&S | Potato (ID) | Tomato (BD) | Lab check |
+|---|---|---|---|---|---|---|---|
+| Phase 7 method (R) | 55.8 ± 1.7 | 59.9 ± 1.1 | 35.4 ± 3.0 | 68.7 ± 2.6 | 14.9 ± 4.6 | 5.3 ± 1.7 | 99.24 |
+| D | 71.0 ± 0.6 | 58.9 ± 0.9 | 81.0 ± 1.4 | 65.5 ± 2.6 | 28.5 ± 5.3 | 4.7 ± 1.6 | 99.29 |
+| **DT** | **73.9 ± 1.1** | **62.4 ± 0.2** | 81.3 ± 1.8 | 66.0 ± 1.1 | 32.0 ± 1.8 | 6.0 ± 1.8 | 99.55 |
+| DB | 70.8 ± 1.8 | 58.6 ± 2.8 | 79.2 ± 3.0 | 64.1 ± 2.6 | 33.4 ± 6.5 | 5.6 ± 0.8 | 98.88 |
+
+DT was chosen on validation and clearly beats R (by 18.1, against a seed SD of 1.7). Soft
+labels raise PlantDoc by 2.5 pp without widening its train–validation gap (23.8 vs 24.7 pp)
+and make confidence more honest: confident answers on field validation photos are right 95%
+of the time (R: 76%). Background pasting does not help. On the Bangladeshi tomato leaves,
+detached leaves on white paper, every model is right on about 5% while naming the crop
+correctly for 80%, collapsing onto *Septoria leaf spot*, *Leaf Mold* and *Late blight*: a
+change of camera, light and background alone breaks the model. The deployed seed scores
+62.5% on PlantDoc field-test (95% CI 59.2–65.9), 64.7% on CD&S, 29.9% on the Indonesian potato
+photos, 5.3% on the Bangladeshi tomato photos and 98.97% on the leak-free lab test.
+
 ## 6. Deployment
 
 MobileNetV1 was deployed first although EfficientNetB0 is more accurate and MobileNetV3-Small
 is smaller: it is the original paper's model, it quantises cleanly, and it is better than
 MobileNetV3-Small on field images (16.33% vs 13.84%), which is where an app is used. After
 fine-tuning on field photos, EfficientNetB0 was clearly better on all three field tests
-(§5.8) and its float16 TF.js model (8.4 MB) fits in the browser, so the app now runs the
-Phase 7 EfficientNetB0. The app averages the same four test-time views as the evaluation;
-on 100 verification images the browser model gives the same top class as Keras on all 100,
-also with test-time augmentation, on the WebAssembly and CPU backends
-(`figures/phase7/tfjs_verify*.json`).
+(§5.8) and its float16 TF.js model (8.4 MB) fits in the browser, so the app now runs
+EfficientNetB0, since Phase 8 the DT model (§5.9). The app averages the same four test-time
+views as the evaluation; on 100 verification images the browser model gives the same top
+class as Keras on all 100, also with test-time augmentation, on the WebAssembly and CPU
+backends (`figures/phase8/tfjs_verify*.json`).
 
 The application (`web/`) is a Next.js progressive web app. The model runs in the browser
 with TensorFlow.js (WebGL, then WebAssembly, then CPU), so photos never leave the device and
@@ -439,8 +473,8 @@ These figures are for MobileNetV1; the EfficientNetB0 model now deployed uses fl
 Because §5.3 shows that confidence does not identify field errors, the app does not present
 the model as a diagnosis tool. It answers "not a leaf" when too few pixels have plant colours,
 "not sure" below 40% confidence and "uncertain" below 70%, shows the top three classes, and
-states on every result the measured field accuracy (61% after Phase 7, 54% after Phase 6;
-16% before).
+states on every result the measured field accuracy (62% after Phase 8, 61% after Phase 7,
+54% after Phase 6; 16% before).
 
 On request the app also shows a Grad-CAM heat map, computed on the device. Automatic
 differentiation is not needed: the network ends in global average pooling, inactive dropout
@@ -467,13 +501,14 @@ explanations either; the FastAPI service in `api/` remains for other clients.
   gap is far larger than this noise.
 - **Three seeds** give little statistical power for differences of 1–2 pp.
 - **The reproduction rests on assumptions** about unreported settings (A1–A9).
-- **Field tests are narrow.** PlantDoc and FieldPlant are tested in-source. The independent
-  test (CD&S) covers two corn diseases only, and FieldPlant covers seven classes; the other
-  31 classes rely on about 45 PlantDoc photos each. Photos from other phones, regions or
-  seasons may score lower. Background randomisation and leaf segmentation were not tried.
-- **The deployed model fits its training photos better than new ones** (about 25 pp on
-  PlantDoc, §5.8). Early stopping on validation loss limits this, but more labelled field
-  photos are the clear next step.
+- **Accuracy on a new source is unpredictable.** The three independent tests give 65% (corn),
+  30% (potato) and 5% (tomato) for the deployed model (§5.9); the other 11 crops have no
+  independent test. Classes outside the five training sources rely on about 45 PlantDoc
+  photos each. Leaf segmentation was not tried; pasting leaves onto field backgrounds did not
+  help.
+- **The deployed model fits its training photos better than new ones** (about 24 pp on
+  PlantDoc, §5.9), and was still improving at its 30-epoch limit. Labelled field photos from
+  many more sources, phones and settings are the clear next step.
 - **Latency** was measured on a laptop CPU, not on a phone.
 
 ## 8. Conclusion
@@ -488,7 +523,10 @@ explanations computed on lab images do not reveal or fix this. What does help is
 field data: about 45 PlantDoc photos per class triple MobileNetV1's field accuracy (18% to
 53–54%) at a cost of under 1 pp in the lab, and make its confidence usable. A second field
 source and a larger network raise this to about 60% on PlantDoc and 69% on corn photos from a
-third, independent source. Work on PlantVillage-derived
+third, independent source; three more sources and soft-label training to 62%. But on
+independent tomato leaves photographed on paper every model is right only about 5% of the
+time: field accuracy is a property of the photo source, and must be measured on sources the
+model has never seen. Work on PlantVillage-derived
 data should report a field benchmark next to lab accuracy, and applications built on it
 should say what that benchmark shows.
 
@@ -537,3 +575,13 @@ BibTeX entries for all references are in `docs/references.bib`.
 [17] E. Moupojou et al. FieldPlant: A dataset of field plant images for plant disease detection and classification with deep learning. *IEEE Access*, vol. 11, 2023. doi:10.1109/ACCESS.2023.3263042.
 
 [18] A. Ahmad, D. Saraswat, A. El Gamal and G. Johal. CD&S dataset: Handheld imagery dataset acquired under field conditions for corn disease identification and severity estimation. *arXiv:2110.12084*, 2021.
+
+[19] GVLiD: GrapeVine Leaf identification of the Diseases. Mendeley Data, version 5, 2026. doi:10.17632/wkymf8bhcg.5.
+
+[20] MLD: A Multi-Class Maize Leaf Disease Image Dataset from Bangladesh. Mendeley Data, version 1, 2026. doi:10.17632/3myfctrgk3.1.
+
+[21] Potato Leaf (Healthy and Late Blight). Mendeley Data, version 2. doi:10.17632/v4w72bsts5.2.
+
+[22] Potato Leaf Disease Dataset in Uncontrolled Environment. Mendeley Data, version 1, 2023. doi:10.17632/ptz377bwb8.1.
+
+[23] Tomato leaf diseases. Mendeley Data, version 1, 2025. doi:10.17632/93h9p62kg4.1.

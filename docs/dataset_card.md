@@ -21,6 +21,8 @@
 | Field test set (out-of-distribution) | PlantDoc classification set (Singh et al., 2020) | git `5467f60` | 2,578 files extracted (from `ml/data/raw/PROVENANCE.json`) | CC BY 4.0 |
 | Field train / val / test (Phase 7) | FieldPlant (Moupojou et al., 2023), Roboflow export on Kaggle `bloox2/fieldplant` | archive SHA-256 `97b7fe8b…` (in `PROVENANCE.json`) | 2,320 leaf crops from 1,480 photos, 7 classes (`docs/figures/phase7/fieldplant_split.json`) | CC BY 4.0 (`README.dataset.txt` in the archive) |
 | Independent field test (Phase 7, test only) | CD&S (Ahmad et al., 2021), OSF `s6ru5`, `Dataset_Original` | per-file SHA-256 in `ml/manifests/cds/all.csv` | 1,020 corn photos, 2 classes | none stated; used only for evaluation, never redistributed |
+| Field train / val / test (Phase 8) | GVLiD grape (Mendeley 10.17632/wkymf8bhcg.5), MLD maize (10.17632/3myfctrgk3.1), potato from Ethiopia (10.17632/v4w72bsts5.2) | per-file SHA-256 in `docs/figures/phase8/*_files.json` | 3,477 / 982 / 430 photos after mapping (`docs/figures/phase8/data_summary.json`) | CC BY 4.0 (Mendeley API) |
+| Independent field tests (Phase 8, test only) | Tomato leaves from Bangladesh (10.17632/93h9p62kg4.1), potato leaves from Indonesia (10.17632/ptz377bwb8.1) | as above | 1,576 / 548 photos | CC BY 4.0 (Mendeley API) |
 
 **License notes.**
 - **PlantVillage** licensing is reported inconsistently. The maintainers' own Hugging Face card
@@ -40,6 +42,11 @@
   crops from one photo and from near-duplicate photos stay in one split (`docs/field2.md` §2).
 - **CD&S** states no licence on its OSF project (checked 2026-11-18), so it is used only to
   test, never to train, and its images are not redistributed.
+- **Phase 8 datasets** are CC BY 4.0, read from the Mendeley Data API and checked at download.
+  A fifth candidate, "Tomato Leaf Disease Classification Dataset in Pakistan"
+  (10.17632/3mbnb82mxd.2), was **not used**: most of its images are augmented copies, and 320
+  of its 830 original photos are near-duplicates of PlantDoc images (`docs/field3.md` §7).
+  PlantWild and PlantSeg (CC BY-NC-ND 4.0, collected from web image search) were not used.
 - This repository never redistributes images. It ships download scripts and CSV manifests
   (file paths, labels and hashes) only.
   The one exception is the small sample grids in `docs/figures/eda/`. They show a few dataset

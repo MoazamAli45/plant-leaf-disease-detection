@@ -1,0 +1,112 @@
+{
+ "grape_gvlid": {
+  "role": "train",
+  "n_mapped": 3477,
+  "n_groups": 2226,
+  "n_near_duplicate_pairs": 3732,
+  "train_dropped_near_eval": 0,
+  "eval_dropped_near_train": 0,
+  "near_plantdoc_or_fieldplant": 0,
+  "counts": {
+   "test": {
+    "Grape___Black_rot": 287,
+    "Grape___Esca_(Black_Measles)": 314,
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 230,
+    "Grape___healthy": 388
+   },
+   "train": {
+    "Grape___Black_rot": 401,
+    "Grape___Esca_(Black_Measles)": 459,
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 324,
+    "Grape___healthy": 555
+   },
+   "val": {
+    "Grape___Black_rot": 120,
+    "Grape___Esca_(Black_Measles)": 115,
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 118,
+    "Grape___healthy": 166
+   }
+  }
+ },
+ "maize_mld": {
+  "role": "train",
+  "n_mapped": 982,
+  "n_groups": 908,
+  "n_near_duplicate_pairs": 84,
+  "train_dropped_near_eval": 0,
+  "eval_dropped_near_train": 6,
+  "near_plantdoc_or_fieldplant": 0,
+  "counts": {
+   "test": {
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 191,
+    "Corn_(maize)___healthy": 148
+   },
+   "train": {
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 278,
+    "Corn_(maize)___healthy": 214
+   },
+   "val": {
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 83,
+    "Corn_(maize)___healthy": 62
+   }
+  }
+ },
+ "potato_et": {
+  "role": "train",
+  "n_mapped": 430,
+  "n_groups": 399,
+  "n_near_duplicate_pairs": 31,
+  "train_dropped_near_eval": 3,
+  "eval_dropped_near_train": 12,
+  "near_plantdoc_or_fieldplant": 0,
+  "counts": {
+   "test": {
+    "Potato___Late_blight": 16,
+    "Potato___healthy": 126
+   },
+   "train": {
+    "Potato___Late_blight": 32,
+    "Potato___healthy": 181
+   },
+   "val": {
+    "Potato___Late_blight": 8,
+    "Potato___healthy": 52
+   }
+  }
+ },
+ "tomato_bd": {
+  "role": "test",
+  "n_mapped": 1616,
+  "n_groups": 1084,
+  "n_near_duplicate_pairs": 673,
+  "train_dropped_near_eval": 0,
+  "eval_dropped_near_train": 40,
+  "near_plantdoc_or_fieldplant": 0,
+  "counts": {
+   "test_only": {
+    "Tomato___Bacterial_spot": 368,
+    "Tomato___Early_blight": 201,
+    "Tomato___Late_blight": 165,
+    "Tomato___Leaf_Mold": 62,
+    "Tomato___Spider_mites Two-spotted_spider_mite": 291,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 389,
+    "Tomato___healthy": 100
+   }
+  }
+ },
+ "potato_id": {
+  "role": "test",
+  "n_mapped": 548,
+  "n_groups": 503,
+  "n_near_duplicate_pairs": 51,
+  "train_dropped_near_eval": 0,
+  "eval_dropped_near_train": 0,
+  "near_plantdoc_or_fieldplant": 0,
+  "counts": {
+   "test_only": {
+    "Potato___Late_blight": 347,
+    "Potato___healthy": 201
+   }
+  }
+ }
+}

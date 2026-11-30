@@ -1,0 +1,146 @@
+path,source_class,label,match,group,source
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_103.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,5,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_108.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,10,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_109.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,11,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_111.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,14,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_134.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,39,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_136.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,41,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_137.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,42,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_143.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,49,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_148.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,54,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_158.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,65,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_159.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,66,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_163.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,71,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_167.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,75,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_17.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,78,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_172.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,81,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_178.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,87,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_183.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,93,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_184.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,94,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_185.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,95,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_192.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,103,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_20.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,112,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_204.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,117,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_214.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,128,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_226.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,141,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_227.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,142,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_233.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,149,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_240.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,157,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_241.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,158,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_248.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,165,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_25.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,167,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_251.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,169,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_259.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,177,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_276.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,195,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_287.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,207,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_294.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,215,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_316.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,240,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_326.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,251,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_33.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,255,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_337.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,263,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_340.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,267,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_345.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,272,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_347.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,274,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_348.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,275,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_349.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,276,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_367.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,296,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_368.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,297,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_374.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,304,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_380.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,311,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_383.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,314,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_385.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,316,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_388.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,319,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_397.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,329,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_4.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,332,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_401.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,335,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_403.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,337,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_405.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,339,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_407.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,341,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_412.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,347,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_432.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,369,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_441.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,379,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_446.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,384,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_463.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,403,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_468.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,407,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_47.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,409,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_470.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,410,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_475.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,415,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_493.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,435,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_495.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,437,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_497.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,439,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_507.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,451,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_522.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,468,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_525.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,471,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_526.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,472,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_531.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,478,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_533.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,480,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_536.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,483,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_55.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,498,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_554.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,503,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_60.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,510,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_69.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,519,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_90.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,543,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_91.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,544,maize_mld
+raw/maize_mld/Maize dataset/Gray_Spot/Gray_Spot_97.JPG,Gray_Spot,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,exact,550,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_117.JPG,Healthy,Corn_(maize)___healthy,exact,572,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_120.JPG,Healthy,Corn_(maize)___healthy,exact,575,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_126.JPG,Healthy,Corn_(maize)___healthy,exact,581,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_143.JPG,Healthy,Corn_(maize)___healthy,exact,598,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_151.JPG,Healthy,Corn_(maize)___healthy,exact,605,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_157.JPG,Healthy,Corn_(maize)___healthy,exact,610,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_177.JPG,Healthy,Corn_(maize)___healthy,exact,629,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_178.JPG,Healthy,Corn_(maize)___healthy,exact,630,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_194.JPG,Healthy,Corn_(maize)___healthy,exact,645,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_195.JPG,Healthy,Corn_(maize)___healthy,exact,646,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_202.JPG,Healthy,Corn_(maize)___healthy,exact,654,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_207.JPG,Healthy,Corn_(maize)___healthy,exact,658,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_21.JPG,Healthy,Corn_(maize)___healthy,exact,661,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_211.JPG,Healthy,Corn_(maize)___healthy,exact,662,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_213.JPG,Healthy,Corn_(maize)___healthy,exact,664,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_217.JPG,Healthy,Corn_(maize)___healthy,exact,668,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_22.JPG,Healthy,Corn_(maize)___healthy,exact,670,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_225.JPG,Healthy,Corn_(maize)___healthy,exact,676,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_226.JPG,Healthy,Corn_(maize)___healthy,exact,677,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_237.JPG,Healthy,Corn_(maize)___healthy,exact,686,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_240.JPG,Healthy,Corn_(maize)___healthy,exact,690,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_259.JPG,Healthy,Corn_(maize)___healthy,exact,707,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_264.JPG,Healthy,Corn_(maize)___healthy,exact,712,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_274.JPG,Healthy,Corn_(maize)___healthy,exact,722,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_276.JPG,Healthy,Corn_(maize)___healthy,exact,724,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_279.JPG,Healthy,Corn_(maize)___healthy,exact,727,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_280.JPG,Healthy,Corn_(maize)___healthy,exact,729,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_287.JPG,Healthy,Corn_(maize)___healthy,exact,735,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_29.JPG,Healthy,Corn_(maize)___healthy,exact,737,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_295.JPG,Healthy,Corn_(maize)___healthy,exact,741,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_309.JPG,Healthy,Corn_(maize)___healthy,exact,754,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_310.JPG,Healthy,Corn_(maize)___healthy,exact,755,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_311.JPG,Healthy,Corn_(maize)___healthy,exact,756,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_317.JPG,Healthy,Corn_(maize)___healthy,exact,761,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_319.JPG,Healthy,Corn_(maize)___healthy,exact,762,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_32.JPG,Healthy,Corn_(maize)___healthy,exact,763,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_322.JPG,Healthy,Corn_(maize)___healthy,exact,766,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_343.JPG,Healthy,Corn_(maize)___healthy,exact,782,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_349.JPG,Healthy,Corn_(maize)___healthy,exact,785,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_35.JPG,Healthy,Corn_(maize)___healthy,exact,786,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_355.JPG,Healthy,Corn_(maize)___healthy,exact,792,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_36.JPG,Healthy,Corn_(maize)___healthy,exact,797,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_377.JPG,Healthy,Corn_(maize)___healthy,exact,814,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_378.JPG,Healthy,Corn_(maize)___healthy,exact,815,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_388.JPG,Healthy,Corn_(maize)___healthy,exact,823,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_389.JPG,Healthy,Corn_(maize)___healthy,exact,824,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_397.JPG,Healthy,Corn_(maize)___healthy,exact,833,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_40.JPG,Healthy,Corn_(maize)___healthy,exact,835,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_408.JPG,Healthy,Corn_(maize)___healthy,exact,843,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_41.JPG,Healthy,Corn_(maize)___healthy,exact,845,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_413.JPG,Healthy,Corn_(maize)___healthy,exact,849,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_417.JPG,Healthy,Corn_(maize)___healthy,exact,851,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_419.JPG,Healthy,Corn_(maize)___healthy,exact,853,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_421.JPG,Healthy,Corn_(maize)___healthy,exact,854,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_424.JPG,Healthy,Corn_(maize)___healthy,exact,856,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_55.JPG,Healthy,Corn_(maize)___healthy,exact,870,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_57.JPG,Healthy,Corn_(maize)___healthy,exact,872,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_62.JPG,Healthy,Corn_(maize)___healthy,exact,877,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_73.JPG,Healthy,Corn_(maize)___healthy,exact,885,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_77.JPG,Healthy,Corn_(maize)___healthy,exact,889,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_87.JPG,Healthy,Corn_(maize)___healthy,exact,898,maize_mld
+raw/maize_mld/Maize dataset/Healthy/Healthy_90.JPG,Healthy,Corn_(maize)___healthy,exact,901,maize_mld

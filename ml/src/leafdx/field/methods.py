@@ -95,7 +95,58 @@ def _augment(x: tf.Tensor, seed: tf.Tensor) -> tf.Tensor:
     return tf.clip_by_value(x, 0.0, 1.0) * 255.0
 
 
-def _train_dataset(x: np.ndarray, y: np.ndarray, batch: int, seed: int) -> tf.data.Dataset:
+NUM_CLASSES = 38
+
+
+def mix_batch(
+    x: tf.Tensor, y: tf.Tensor, seed: tf.Tensor, mixup_alpha: float = 0.2, cutmix_alpha: float = 1.0
+) -> tuple[tf.Tensor, tf.Tensor]:
+    """MixUp (Zhang et al., 2018) or CutMix (Yun et al., 2019), with probability 1/2 each, on
+    one batch of images ``x`` and soft labels ``y``. The batch is mixed with its own reversal,
+    with one mixing weight per batch drawn from Beta(alpha, alpha)."""
+    s = tf.random.experimental.stateless_split(seed, 4)
+
+    def beta(alpha: float, sd: tf.Tensor) -> tf.Tensor:
+        g = tf.random.stateless_gamma([2], sd, alpha=[alpha, alpha])
+        return g[0] / (g[0] + g[1])
+
+    xr, yr = tf.reverse(x, [0]), tf.reverse(y, [0])
+    use_cutmix = tf.random.stateless_uniform([], s[0]) < 0.5
+
+    def mixup() -> tuple[tf.Tensor, tf.Tensor]:
+        lam = beta(mixup_alpha, s[1])
+        return lam * x + (1 - lam) * xr, lam * y + (1 - lam) * yr
+
+    def cutmix() -> tuple[tf.Tensor, tf.Tensor]:
+        lam = beta(cutmix_alpha, s[2])
+        h, w = tf.shape(x)[1], tf.shape(x)[2]
+        cut = tf.sqrt(1.0 - lam)
+        ch = tf.cast(tf.cast(h, tf.float32) * cut, tf.int32)
+        cw = tf.cast(tf.cast(w, tf.float32) * cut, tf.int32)
+        c = tf.random.stateless_uniform([2], s[3])
+        cy = tf.cast(c[0] * tf.cast(h, tf.float32), tf.int32)
+        cx = tf.cast(c[1] * tf.cast(w, tf.float32), tf.int32)
+        y0, y1 = tf.maximum(cy - ch // 2, 0), tf.minimum(cy + ch // 2, h)
+        x0, x1 = tf.maximum(cx - cw // 2, 0), tf.minimum(cx + cw // 2, w)
+        rows = tf.logical_and(tf.range(h) >= y0, tf.range(h) < y1)
+        cols = tf.logical_and(tf.range(w) >= x0, tf.range(w) < x1)
+        box = tf.cast(tf.logical_and(rows[:, None], cols[None, :]), x.dtype)[None, :, :, None]
+        area = tf.cast((y1 - y0) * (x1 - x0), tf.float32) / tf.cast(h * w, tf.float32)
+        return x * (1 - box) + xr * box, (1 - area) * y + area * yr
+
+    return tf.cond(use_cutmix, cutmix, mixup)
+
+
+def _train_dataset(
+    x: np.ndarray,
+    y: np.ndarray,
+    batch: int,
+    seed: int,
+    label_smoothing: float = 0.0,
+    mix: bool = False,
+) -> tf.data.Dataset:
+    """Augmented training batches. With ``label_smoothing`` or ``mix`` the labels are soft
+    (one-hot, smoothed, then mixed per batch); otherwise class indices."""
     ds = tf.data.Dataset.from_tensor_slices((x, y)).shuffle(len(x), seed=seed)
     ds = ds.map(lambda a, b: (tf.cast(a, tf.float32), b))
     rng = tf.data.Dataset.random(seed=seed).batch(2)
@@ -103,7 +154,22 @@ def _train_dataset(x: np.ndarray, y: np.ndarray, batch: int, seed: int) -> tf.da
         lambda ab, r: (_augment(ab[0], tf.cast(r, tf.int32)), ab[1]),
         num_parallel_calls=tf.data.AUTOTUNE,
     )
-    return ds.batch(batch).prefetch(tf.data.AUTOTUNE)
+    ds = ds.batch(batch)
+    if label_smoothing or mix:
+        eps = label_smoothing
+
+        def soft(a: tf.Tensor, b: tf.Tensor) -> tuple[tf.Tensor, tf.Tensor]:
+            t = tf.one_hot(b, NUM_CLASSES)
+            return a, t * (1 - eps) + eps / NUM_CLASSES
+
+        ds = ds.map(soft)
+        if mix:
+            rng2 = tf.data.Dataset.random(seed=seed + 7919).batch(2)
+            ds = tf.data.Dataset.zip((ds, rng2)).map(
+                lambda ab, r: mix_batch(ab[0], ab[1], tf.cast(r, tf.int32)),
+                num_parallel_calls=tf.data.AUTOTUNE,
+            )
+    return ds.prefetch(tf.data.AUTOTUNE)
 
 
 def finetune(
@@ -115,25 +181,31 @@ def finetune(
     patience: int,
     seed: int,
     batch: int = 32,
+    label_smoothing: float = 0.0,
+    mix: bool = False,
 ) -> dict[str, Any]:
     """Fine-tune the whole network on the union of ``train`` sets, with batch-normalisation
-    layers in inference mode, early stopping on ``val`` loss and the best weights restored."""
+    layers in inference mode, early stopping on ``val`` loss and the best weights restored.
+    With ``label_smoothing`` or ``mix`` (MixUp/CutMix) training uses soft labels; the
+    validation loss stays the plain cross-entropy of the true (one-hot) labels."""
     keras.utils.set_random_seed(seed)
     for bn in batchnorm_layers(model):
         bn.trainable = False  # keep the moving statistics; with Keras 3 this is inference mode
     x = np.concatenate([s.x for s in train])
     y = np.concatenate([s.y for s in train])
+    soft = bool(label_smoothing or mix)
     model.compile(
         optimizer=keras.optimizers.Adam(lr),
-        loss="sparse_categorical_crossentropy",
+        loss="categorical_crossentropy" if soft else "sparse_categorical_crossentropy",
         metrics=["accuracy"],
     )
+    val_y = keras.utils.to_categorical(val.y, NUM_CLASSES) if soft else val.y
     stop = keras.callbacks.EarlyStopping(
         monitor="val_loss", patience=patience, restore_best_weights=True
     )
     hist = model.fit(
-        _train_dataset(x, y, batch, seed),
-        validation_data=(val.x.astype(np.float32), val.y),
+        _train_dataset(x, y, batch, seed, label_smoothing, mix),
+        validation_data=(val.x.astype(np.float32), val_y),
         epochs=epochs,
         callbacks=[stop],
         verbose=2,

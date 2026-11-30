@@ -6,8 +6,8 @@
  * pixels in [0, 255] at 224 x 224; preprocessing is inside the model. Images never leave the
  * device.
  *
- * Verified against the Keras model in Node (docs/figures/phase7/tfjs_verify*.json, phase6 for
- * the earlier MobileNetV1): same top-1 class as Keras, also with the 4-view test-time
+ * Verified against the Keras model in Node (docs/figures/phase8/tfjs_verify*.json; phase6 and
+ * phase7 for earlier models): same top-1 class as Keras, also with the 4-view test-time
  * augmentation, and the same Grad-CAM maps.
  */
 

@@ -133,15 +133,37 @@ def update_service_worker(web: Path) -> str:
     return version
 
 
+PHASE8_TESTS = {
+    "fieldplant_test": "fp_test",
+    "grape_gvlid_test": "grape_gvlid_test",
+    "maize_mld_test": "maize_mld_test",
+    "potato_et_test": "potato_et_test",
+    "cds": "cds",
+    "tomato_bd": "tomato_bd",
+    "potato_id": "potato_id",
+}
+
+
 def phase7_tests(info: dict, tta: bool) -> dict:
-    """FieldPlant-test and CD&S results of the run (same model, checked above)."""
+    """The run's other field test results (same model, checked above): FieldPlant-test and
+    CD&S (Phase 7), plus the new in-source and independent tests (Phase 8)."""
     m, t = info["metrics"], "_tta" if tta else ""
-    keep = ("n", "accuracy", "balanced_accuracy", "macro_f1", "ece", "corn_accuracy")
-    return {
-        "fieldplant_test": {k: v for k, v in m[f"fp_test{t}"].items() if k in keep},
-        "cds": {k: v for k, v in m[f"cds{t}"].items() if k in keep},
-        "selection_val": m[f"selection{t}"],
+    keep = (
+        "n",
+        "accuracy",
+        "balanced_accuracy",
+        "top3_accuracy",
+        "macro_f1",
+        "ece",
+        "corn_accuracy",
+        "same_crop",
+    )
+    names = PHASE8_TESTS if info.get("phase") == 8 else {"fieldplant_test": "fp_test", "cds": "cds"}
+    out: dict = {
+        k: {kk: v for kk, v in m[f"{f}{t}"].items() if kk in keep} for k, f in names.items()
     }
+    out["selection_val"] = m[f"selection{t}"]
+    return out
 
 
 def dir_mb(p: Path) -> float:
@@ -167,7 +189,7 @@ def main(argv: list[str] | None = None) -> None:
 
     # 1. the saved file reproduces the run (PlantDoc field-val)
     val = fd.field("val", a.data_root, a.cache)
-    saved = np.load(a.run / ("probs_pd_val.npz" if phase == 7 else "probs_field_val.npz"))["probs"]
+    saved = np.load(a.run / ("probs_pd_val.npz" if phase >= 7 else "probs_field_val.npz"))["probs"]
     diff = float(np.abs(predict(model, val) - saved).max())
     if diff > 1e-4:
         raise SystemExit(f"model.keras does not reproduce the run's predictions (max diff {diff})")
@@ -223,11 +245,13 @@ def main(argv: list[str] | None = None) -> None:
         api_model.mkdir(parents=True, exist_ok=True)
         shutil.copy(a.run / "model.keras", api_model / "inference.keras")
 
-    data = (
-        "labelled PlantDoc field-train images and FieldPlant leaf crops (at most 100 per class)"
-        if phase == 7
-        else "labelled PlantDoc field-train images"
-    )
+    data = {
+        7: "labelled PlantDoc field-train images and FieldPlant leaf crops (at most 100 per class)",
+        8: "labelled field photos from PlantDoc, FieldPlant, GVLiD (grape), MLD (maize) and an "
+        "Ethiopian potato set (at most 100 per class per new source)",
+    }.get(phase, "labelled PlantDoc field-train images")
+    if phase == 8 and info.get("mix"):
+        data += ", with label smoothing and MixUp/CutMix"
     out = {
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "run": str(a.run),
@@ -241,7 +265,7 @@ def main(argv: list[str] | None = None) -> None:
         "k_per_class": info.get("k") or "all",
         "seed": info["seed"],
         "n_field_train": info.get("n_train", 0) - info["n_lab_replay"]
-        if phase == 7
+        if phase >= 7
         else info["n_field_train"],
         "n_lab_replay": info["n_lab_replay"],
         "lr": info["lr"],
@@ -260,7 +284,7 @@ def main(argv: list[str] | None = None) -> None:
             "ece": test_m["ece"],
         },
         "single_view": single,
-        "other_field_tests": phase7_tests(info, a.tta) if phase == 7 else None,
+        "other_field_tests": phase7_tests(info, a.tta) if phase >= 7 else None,
         "before_fine_tuning": previous_model(info["model"]),
         "tfjs_fp16_mb": round(dir_mb(tfjs), 2),
         "check_max_prob_diff_vs_run": diff,

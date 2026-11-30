@@ -31,6 +31,7 @@ such a number means anything for a farmer with a phone:
 | 5. Documentation | Report, model card, dataset card |
 | 6. Field accuracy | Split the field photos into train, validation and test sets (keeping copies of a photo together), compared methods with and without labelled field photos under a protocol fixed in advance, and deployed the best one in the app |
 | 7. More field data | Added a second field dataset (FieldPlant, plantation photos), tried a larger network, tested on corn photos from a third source never used for training, checked for overfitting, and deployed the winner |
+| 8. More sources | Added three more field datasets (grape, maize, potato), tried label smoothing with MixUp/CutMix and pasting lab leaves onto field backgrounds, tested on three independent sources (corn, tomato, potato), and deployed the winner |
 
 ## What we found
 
@@ -60,6 +61,14 @@ All numbers are averages over three training runs and come straight from the sav
    (the MobileNetV1 model: 54.3%, 50.0% and 60.0%), with 99.4% kept on lab photos. The model
    still fits its training photos better than new ones (about 25 points), so more labelled
    field photos remain the main need. Details in [docs/field2.md](docs/field2.md).
+9. **More sources help where they apply, but new sources can still fail badly.** Adding
+   grape, maize and potato field photos and training with label smoothing and MixUp/CutMix
+   gives 62.4% on held-out PlantDoc photos and 81–100% on held-out photos of the new sources
+   (the previous model: 59.9% and 34–56%), and doubles accuracy on independent potato photos
+   from Indonesia (15% → 32%). Its confident answers are right more often (95% on validation,
+   from 76%). But on independent tomato leaves from Bangladesh, photographed on paper with a
+   phone, every model is right only about 5% of the time. Details in
+   [docs/field3.md](docs/field3.md).
 
 Trained on lab photos only (mean of 3 runs; field photos: all 2,557 PlantDoc images):
 
@@ -71,11 +80,13 @@ Trained on lab photos only (mean of 3 runs; field photos: all 2,557 PlantDoc ima
 | MobileNetV3-Small | 0.96 | 98.5% | 13.8% |
 | EfficientNetB0 | 4.10 | 99.2% | 18.2% |
 | MobileNetV1 + PlantDoc fine-tuning | 3.27 | 97.8% | 54.3%* |
-| **EfficientNetB0 + PlantDoc and FieldPlant fine-tuning** (used in the app) | 4.10 | 99.0% | 60.8%* |
+| EfficientNetB0 + PlantDoc and FieldPlant fine-tuning | 4.10 | 99.0% | 60.8%* |
+| **EfficientNetB0 + five field datasets, soft-label training** (used in the app) | 4.10 | 99.0% | 62.5%* |
 
-\* one training run, on the 898 held-out field-test photos, which were not used for training
-or for any choice; the app model was the best of three runs on validation photos, and the
-three runs average 59.9%.
+\* one training run, on the 898 held-out PlantDoc field-test photos, which were not used for
+training or for any choice; each app model was the best of three runs on validation photos
+(the three runs of the current one average 62.4%). Photos from sources the model never saw
+can score much lower (see finding 9).
 
 ## What is Grad-CAM?
 
@@ -98,7 +109,7 @@ The web app classifies a leaf photo into one of 38 classes (14 crops, healthy or
 model runs inside the browser, so photos stay on the phone, and the app keeps working without
 internet once it has been opened. It answers "not a leaf" when the photo has too few plant
 colours, says "not sure" when the model is unsure, always shows the three most likely classes,
-and states the measured accuracy on field photos (61% on held-out PlantDoc photos). It also includes a
+and states the measured accuracy on field photos (62% on held-out PlantDoc photos). It also includes a
 library of the 38 classes and a page with the research results. On request it also draws a
 Grad-CAM heat map of where the model looked, computed on the phone as well.
 
@@ -140,8 +151,9 @@ flowchart LR
 ## Data
 
 Training images come from the New Plant Diseases Dataset, a re-release of PlantVillage
-(CC BY-SA 3.0); field photos from PlantDoc and FieldPlant (both CC BY 4.0); CD&S corn photos (no licence
-stated) are used only for testing. The repository contains no dataset
+(CC BY-SA 3.0); field photos from PlantDoc, FieldPlant, GVLiD (grape), MLD (maize) and an Ethiopian potato
+set (all CC BY 4.0). CD&S corn photos (no licence stated) and tomato and potato sets from
+Bangladesh and Indonesia (CC BY 4.0) are used only for testing. The repository contains no dataset
 images apart from small example figures, with attribution. See the
 [dataset card](docs/dataset_card.md).
 

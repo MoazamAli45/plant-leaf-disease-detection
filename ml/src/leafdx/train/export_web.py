@@ -122,8 +122,20 @@ def research(out: Path) -> Path:
         else None
     )
     data["sources"]["phase7"] = "docs/figures/phase7/results.csv, diagnostics.csv"
+    # Phase 8 (three more field sources, stronger training, three independent tests)
+    p8 = FIG / "phase8"
+    data["phase8"] = (
+        {
+            "results": _csv(p8 / "results.csv"),
+            "data": json.loads((p8 / "data_summary.json").read_text()),
+            "confidence": _csv(p8 / "confidence_bands.csv"),
+        }
+        if (p8 / "results.csv").exists()
+        else None
+    )
+    data["sources"]["phase8"] = "docs/figures/phase8/results.csv, data_summary.json"
     # the deployed model: the latest phase that deployed one
-    deployed = next((d for d in (p7, p6) if (d / "deployed.json").exists()), None)
+    deployed = next((d for d in (p8, p7, p6) if (d / "deployed.json").exists()), None)
     data["deployed"] = json.loads((deployed / "deployed.json").read_text()) if deployed else None
     data["sources"]["deployed"] = (
         str((deployed / "deployed.json").relative_to(FIG.parent.parent)) if deployed else None

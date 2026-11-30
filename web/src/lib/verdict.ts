@@ -6,6 +6,11 @@
  * only when the top probability is at least 0.7 keeps 98.8% of images at 99.2% accuracy.
  * On field photos (PlantDoc) the same model is right only about 20% of the time even when
  * confident, so the app always shows a field-photo caveat. It never claims certainty.
+ *
+ * Checked again for each deployed field model (docs/figures/phase7 and phase8,
+ * confidence_bands.md). For the Phase 8 EfficientNetB0 on field validation photos,
+ * "confident" answers (58% of photos) are right 95% of the time, "uncertain" 79%, "not sure"
+ * 33%; the thresholds were kept.
  */
 
 export const CONFIDENT = 0.7;

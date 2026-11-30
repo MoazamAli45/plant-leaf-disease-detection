@@ -98,3 +98,29 @@ def test_bootstrap_interval_contains_the_estimate_and_is_seeded():
     lo, hi = bootstrap_ci(y, probs)
     assert lo < acc < hi and hi - lo < 0.15
     assert (lo, hi) == bootstrap_ci(y, probs)
+
+
+def test_mix_batch_keeps_label_mass_and_mixes_images() -> None:
+    import tensorflow as tf
+
+    from leafdx.field.methods import mix_batch
+
+    x = tf.concat([tf.zeros((2, 8, 8, 3)), tf.fill((2, 8, 8, 3), 255.0)], 0)
+    y = tf.one_hot([0, 0, 1, 1], 38)
+    for s in range(20):
+        xm, ym = mix_batch(x, y, tf.constant([s, 1]))
+        assert np.allclose(tf.reduce_sum(ym, 1).numpy(), 1.0, atol=1e-5)
+        # the share of class 1 in each label equals the share of bright pixels in its image
+        share = tf.reduce_mean(xm / 255.0, axis=[1, 2, 3]).numpy()
+        assert np.allclose(share, ym[:, 1].numpy(), atol=0.02)
+
+
+def test_leaf_mask_finds_a_leaf_on_a_plain_background() -> None:
+    from leafdx.field.composite import leaf_mask
+
+    img = np.full((224, 224, 3), 200, np.uint8)
+    img[60:170, 50:180] = (40, 140, 40)
+    m = leaf_mask(img)
+    assert m is not None
+    assert m[110, 110] > 0.9 and m[10, 10] < 0.1
+    assert leaf_mask(np.full((224, 224, 3), 200, np.uint8)) is None

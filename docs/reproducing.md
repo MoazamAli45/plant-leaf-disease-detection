@@ -88,6 +88,28 @@ bash results/_logs_p7/pflong.sh                        # PF-long (EfficientNetB0
 R=results/p7_PF-long_p3_efficientnet_b0/seed1
 .venv/bin/python -m leafdx.field.deploy --run $R --tta
 .venv/bin/python -m leafdx.field.phase7 per-class            # per_class_deployed.{csv,md}
+.venv/bin/python -m leafdx.field.phase7 confidence           # confidence_bands.{csv,md}
+.venv/bin/python -m leafdx.train.export_web verify --model $R/model.keras
+(cd ../web && npm run verify-model && npx vitest run src/lib/__tests__/tta-model.test.ts \
+  src/lib/__tests__/gradcam-model.test.ts)
+.venv/bin/python -m leafdx.train.export_web research
+```
+
+## 3d. More field sources and three independent tests (Phase 8)
+
+Protocol and results: [`field3.md`](field3.md). Downloads come from the Mendeley Data public
+API with each file's published SHA-256 checked (about 2 GB). Training runs on a laptop CPU
+(about 11 hours for the sweep).
+
+```bash
+.venv/bin/python -m leafdx.data.mendeley download        # 5 datasets, licence checked (CC BY 4.0)
+.venv/bin/python -m leafdx.data.phase8_data prepare      # grouping, splits, leakage checks -> manifests/phase8/
+bash results/_logs_p8/sweep.sh                           # R, D, DT, DB x 3 seeds; diagnose; report
+R=results/p8_DT/seed0                                    # chosen in docs/field3.md §6.2
+.venv/bin/python -m leafdx.field.deploy --run $R --tta
+.venv/bin/python -m leafdx.field.phase8 per-class        # per_class_deployed.{csv,md}
+.venv/bin/python -m leafdx.field.phase8 confidence       # confidence_bands.{csv,md}
+.venv/bin/python -m leafdx.field.phase8 baseline         # lab-only model on the Phase 8 sets
 .venv/bin/python -m leafdx.train.export_web verify --model $R/model.keras
 (cd ../web && npm run verify-model && npx vitest run src/lib/__tests__/tta-model.test.ts \
   src/lib/__tests__/gradcam-model.test.ts)

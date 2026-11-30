@@ -39,7 +39,10 @@ export type FieldAdapted = {
   /** Phase 7: FieldPlant-test and the independent CD&S test (corn). */
   other_field_tests?: {
     fieldplant_test: { n: number; accuracy: number; balanced_accuracy: number };
-    cds: { n: number; accuracy: number; corn_accuracy: number };
+    cds: { n: number; accuracy: number; corn_accuracy?: number };
+    /** Phase 8 independent tests. */
+    tomato_bd?: { n: number; accuracy: number; top3_accuracy: number };
+    potato_id?: { n: number; accuracy: number; top3_accuracy: number };
   } | null;
 };
 
