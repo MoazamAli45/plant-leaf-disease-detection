@@ -19,10 +19,11 @@ export default function AboutPage() {
       <header className="space-y-3">
         <h1 className="text-3xl font-semibold tracking-tight">About LeafDx</h1>
         <p className="text-lg text-muted-foreground">
-          LeafDx is a research project by Ali Usman and Syed Moazam Ali (Department of Software
-          Engineering, University of Engineering and Technology Taxila). It builds on their paper
-          comparing a traditional CNN with MobileNet for plant leaf disease detection, audits the
-          dataset that paper used, and tests the models on real field photos.
+          LeafDx is a research project by Syed Moazam Ali (Department of Software Engineering,
+          University of Engineering and Technology Taxila). It builds on an earlier paper by Ali
+          Usman and Syed Moazam Ali comparing a traditional CNN with MobileNet for plant leaf
+          disease detection, audits the dataset that paper used, and tests the models on real
+          field photos.
         </p>
       </header>
 

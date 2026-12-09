@@ -11,9 +11,9 @@ A research + engineering project that classifies plant leaf diseases from photos
 14 crops, healthy or diseased) and asks a harder question than "how accurate is it?": **does lab
 accuracy hold on real field photos?**
 
-- **Authors:** Syed Moazam Ali (GitHub `MoazamAli45`) and Ali Usman. The technical report
-  (`docs/report.md`) is by Syed Moazam Ali; the original paper it revisits is by Ali Usman and
-  Syed Moazam Ali.
+- **Author:** Syed Moazam Ali (GitHub `MoazamAli45`), working on this project alone. The
+  technical report (`docs/report.md`) is by Syed Moazam Ali; the original paper it revisits is
+  by Ali Usman and Syed Moazam Ali.
 - **Origin:** an earlier unpublished paper of theirs (UET Taxila, Dept. of Software Engineering),
   *"Plant Leaf Disease Detection Using Traditional CNN and MobileNet Architecture"*
   (`docs/paper.pdf`). It reported a custom CNN at 90.25% and MobileNet at 95.47% validation
